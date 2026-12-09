@@ -1,13 +1,12 @@
-
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import PageShell from "@/components/PageShell";
 
 const indices = [
   { name: "NIFTY 50", symbol: "NIFTY" },
-  { name: "SENSEX", symbol: "SENSEX" },
   { name: "BANK NIFTY", symbol: "BANKNIFTY" },
 ];
+
 const sectorIndices = [
   { name: "NIFTY IT", symbol: "NIFTYIT" },
   { name: "NIFTY METAL", symbol: "NIFTYMETAL" },
@@ -207,7 +206,8 @@ export default async function SubscriberMarketBriefPage() {
           Indian equity market overview and daily market intelligence.
         </p>
 
-        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {/* Row 1 and Row 2: two cards per row */}
+        <div className="mt-8 grid gap-5 sm:grid-cols-2">
           {indices.map((item) => {
             const data = latestIndexData[item.symbol];
 
@@ -281,65 +281,66 @@ export default async function SubscriberMarketBriefPage() {
               </div>
             )}
           </div>
-
-          {/* Sector Data - all seven indices visible, no click required */}
-          <div className="rounded-xl border border-slate-700 bg-slate-900/60 p-5">
-            <h2 className="text-sm font-semibold text-slate-400">
-              SECTOR DATA
-            </h2>
-
-            <div className="mt-4 space-y-3">
-              {sectorIndices.map((item) => {
-                const data = latestIndexData[item.symbol];
-                const close = data ? Number(data.close) : null;
-                const previous = data ? Number(data.previous_close) : null;
-                const change =
-                  close !== null && previous !== null
-                    ? close - previous
-                    : null;
-                const percentage =
-                  previous !== null && previous > 0 && change !== null
-                    ? (change / previous) * 100
-                    : null;
-
-                return (
-                  <div
-                    key={item.symbol}
-                    className="flex items-center justify-between gap-3 border-b border-slate-800 pb-2 last:border-0 last:pb-0"
-                  >
-                    <span className="text-xs font-medium text-slate-300">
-                      {item.name}
-                    </span>
-
-                    {close !== null && change !== null && percentage !== null ? (
-                      <span className="whitespace-nowrap text-right text-xs font-semibold text-white">
-{formatNumber(close)}{" "}
-<span className={changeColor(change)}>
-  {change > 0 ? "+" : ""}
-  {formatNumber(change)} (
-  {percentage > 0 ? "+" : ""}
-  {percentage.toFixed(2)}%)
-</span>
-</span>
-) : (
-  <span className="text-xs text-slate-500">
-    Data unavailable
-                      </span>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
-            <p className="mt-4 border-t border-slate-800 pt-3 text-xs text-slate-500">
-              Trade Date: {latestIndexData["NIFTYIT"]?.trade_date ?? "—"}
-            </p>
-          </div>
         </div>
 
+        {/* Row 3: full-width Sectoral Indices card */}
+        <div className="mt-6 rounded-xl border border-slate-700 bg-slate-900/60 p-6">
+          <h2 className="text-sm font-semibold text-slate-400">
+            SECTORAL INDICES
+          </h2>
 
+          <div className="mt-4 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+            {sectorIndices.map((item) => {
+              const data = latestIndexData[item.symbol];
+              const close = data ? Number(data.close) : null;
+              const previous = data ? Number(data.previous_close) : null;
+              const change =
+                close !== null && previous !== null
+                  ? close - previous
+                  : null;
+              const percentage =
+                previous !== null && previous > 0 && change !== null
+                  ? (change / previous) * 100
+                  : null;
+
+              return (
+                <div
+                  key={item.symbol}
+                  className="flex items-center justify-between gap-3 border-b border-slate-800 pb-2"
+                >
+                  <span className="text-xs font-medium text-slate-300">
+                    {item.name}
+                  </span>
+
+                  {close !== null && change !== null && percentage !== null ? (
+                    <span className="whitespace-nowrap text-right text-xs font-semibold text-white">
+                      {formatNumber(close)}{" "}
+                      <span className={changeColor(change)}>
+                        {change > 0 ? "+" : ""}
+                        {formatNumber(change)} (
+                        {percentage > 0 ? "+" : ""}
+                        {percentage.toFixed(2)}%)
+                      </span>
+                    </span>
+                  ) : (
+                    <span className="text-xs text-slate-500">
+                      Data unavailable
+                    </span>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+
+          <p className="mt-4 border-t border-slate-800 pt-3 text-xs text-slate-500">
+            Trade Date: {latestIndexData["NIFTYIT"]?.trade_date ?? "—"}
+          </p>
+        </div>
+
+        {/* Row 4: full-width NIFTY 500 Advance / Decline card */}
         <div
           id="market-breadth"
-          className="mt-10 scroll-mt-8 rounded-xl border border-slate-700 bg-slate-900/60 p-6"
+          className="mt-6 scroll-mt-8 rounded-xl border border-slate-700 bg-slate-900/60 p-6"
         >
           <h2 className="text-xl font-bold text-white">
             NIFTY 500 Advance / Decline
