@@ -138,9 +138,9 @@ export default function SiteFooter() {
         </div>
       </div>
 
-      <div className="border-t border-slate-800 px-6 py-5 text-center text-xs text-slate-500">
-        © {new Date().getFullYear()} KARDB. All rights reserved.
-      </div>
+      <div className="border-t border-slate-800 px-6 py-5 text-center text-xs text-slate-300">
+  © {new Date().getFullYear()} KARDB. All rights reserved.
+</div>
     </footer>
   );
 }

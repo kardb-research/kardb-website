@@ -173,7 +173,7 @@ export default function HomePage() {
                 </Link>
               </div>
 
-              <p className="mt-5 text-xs leading-6 text-slate-500">
+              <p className="mt-5 text-xs leading-6 text-slate-300">
                 Platform development and educational demonstration only.
                 No paid research service is currently being offered.
               </p>
