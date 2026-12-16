@@ -32,7 +32,8 @@ export default async function SiteHeader() {
       const access = data[0];
 
       isAdmin = access.role === "admin";
-      hasActiveSubscription = access.has_active_subscription === true;
+      hasActiveSubscription =
+        access.has_active_subscription === true;
       userName = access.full_name || "";
     }
 
@@ -40,7 +41,8 @@ export default async function SiteHeader() {
       await supabase.rpc("get_trial_access");
 
     if (!trialError && trialData?.length) {
-      isTrialActive = trialData[0].is_trial_active === true;
+      isTrialActive =
+        trialData[0].is_trial_active === true;
     }
   }
 
@@ -52,12 +54,16 @@ export default async function SiteHeader() {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-6 py-4">
         <Link
           href="/"
+          aria-label="KARDB home"
           className="shrink-0 text-xl font-black tracking-tight text-white"
         >
-          KARDB<span className="text-cyan-400">.</span>
+          KARDB<span aria-hidden="true" className="text-cyan-400">.</span>
         </Link>
 
-        <nav className="hidden items-center gap-4 lg:flex">
+        <nav
+          aria-label="Primary navigation"
+          className="hidden items-center gap-4 lg:flex"
+        >
           {links.map(([label, href]) => (
             <Link
               key={href}
@@ -89,7 +95,10 @@ export default async function SiteHeader() {
               </Link>
 
               {userName && (
-                <span className="whitespace-nowrap text-sm font-semibold text-cyan-400">
+                <span
+                  aria-label={`Signed in as ${userName}`}
+                  className="whitespace-nowrap text-sm font-semibold text-cyan-400"
+                >
                   {userName}
                 </span>
               )}
@@ -131,12 +140,15 @@ export default async function SiteHeader() {
       </div>
 
       <div className="overflow-x-auto border-t border-slate-800/60 lg:hidden">
-        <nav className="mx-auto flex min-w-max items-center gap-5 px-6 py-3">
+        <nav
+          aria-label="Mobile primary navigation"
+          className="mx-auto flex min-w-max items-center gap-5 px-6 py-3"
+        >
           {links.map(([label, href]) => (
             <Link
               key={href}
               href={href}
-              className="text-sm text-slate-300 hover:text-cyan-400"
+              className="whitespace-nowrap text-sm text-slate-300 hover:text-cyan-400"
             >
               {label}
             </Link>
