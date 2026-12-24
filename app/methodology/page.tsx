@@ -6,14 +6,14 @@ import PageShell from "@/components/PageShell";
 export const metadata: Metadata = {
   title: "Research Methodology | KARDB",
   description:
-    "Explore KARDB's proposed integrated equity research methodology covering fundamental analysis, financial statements, valuation, technical analysis, peer comparison and risk assessment.",
+    "Explore KARDB's integrated equity research methodology covering fundamental analysis, financial statements, valuation, technical analysis, peer comparison and risk assessment.",
   alternates: {
     canonical: "https://kardb.com/methodology",
   },
   openGraph: {
     title: "Research Methodology | KARDB",
     description:
-      "Understand KARDB's proposed integrated approach to fundamental, financial and technical research.",
+      "Understand KARDB's integrated approach to fundamental, financial and technical research.",
     url: "https://kardb.com/methodology",
     siteName: "KARDB",
     type: "website",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Research Methodology | KARDB",
     description:
-      "Explore KARDB's proposed integrated equity research methodology.",
+      "Explore KARDB's integrated equity research methodology.",
   },
 };
 
@@ -258,13 +258,13 @@ export default function MethodologyPage() {
             </h1>
 
             <p className="mt-7 max-w-3xl text-base leading-8 text-slate-300 md:text-lg">
-              KARDB is developing an integrated research framework
+              KARDB applies an integrated research framework
               combining fundamental analysis, financial assessment,
               valuation, technical analysis and risk evaluation.
             </p>
 
             <p className="mt-5 max-w-3xl text-sm leading-7 text-slate-400">
-              The proposed approach aims to examine companies from
+              This approach examines companies from
               multiple perspectives rather than relying on a single
               financial metric or isolated market indicator.
             </p>
@@ -299,7 +299,7 @@ export default function MethodologyPage() {
             </h2>
 
             <p className="mt-5 max-w-3xl text-sm leading-7 text-slate-400 md:text-base">
-              The proposed process moves from data identification to
+              The research process moves from data identification to
               analytical interpretation and research communication.
             </p>
 
@@ -404,7 +404,7 @@ export default function MethodologyPage() {
             </h2>
 
             <p className="mt-5 max-w-3xl text-sm leading-7 text-slate-400 md:text-base">
-              The proposed technical analysis framework examines
+              The technical analysis approach examines
               historical price behaviour, trend structure, momentum
               and trading activity. It complements fundamental
               research and does not replace business or financial analysis.
@@ -554,32 +554,41 @@ export default function MethodologyPage() {
           </div>
         </section>
 
-        {/* Regulatory Status */}
+        {/* Registration and Research Services */}
         <section className="border-t border-slate-800 bg-slate-900/50">
           <div className="mx-auto max-w-6xl px-6 py-12 md:py-16">
-            <div className="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-7 md:p-9">
-              <p className="text-xs font-bold tracking-[0.2em] text-amber-400">
-                PLATFORM AND REGULATORY STATUS
+            <div className="rounded-2xl border border-cyan-400/30 bg-cyan-400/5 p-7 md:p-9">
+              <p className="text-xs font-bold tracking-[0.2em] text-cyan-400">
+                REGISTRATION &amp; RESEARCH SERVICES
               </p>
 
               <h2 className="mt-4 text-2xl font-bold text-white">
-                KARDB is under development.
+                Independent equity research with a structured methodology.
               </h2>
 
               <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
-                KARDB has not been granted SEBI registration as a
-                Research Analyst as of 21 November 2026. The platform
-                is under development. KARDB is not currently offering
-                paid research subscriptions or regulated Research
-                Analyst services.
+                KARDB Equity Research is registered with the Securities and Exchange Board of India (SEBI) as a Research Analyst (SEBI Registration No. INH000033293) and enlisted with BSE Limited (BSE Enlistment No. 7839). Both registration and enlistment are effective from 17 December 2026.
               </p>
 
-              <Link
-                href="/regulatory/sebi-registration"
-                className="mt-6 inline-block text-sm font-bold text-cyan-400 underline underline-offset-4 hover:text-cyan-300"
-              >
-                View registration status
-              </Link>
+              <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
+                Research services are provided subject to applicable client KYC, service terms, disclosures and client consent requirements. The methodology applied in each report may vary according to the company, research objective and availability of information.
+              </p>
+
+              <div className="mt-6 flex flex-wrap gap-5">
+                <Link
+                  href="/pricing"
+                  className="inline-block text-sm font-bold text-cyan-400 underline underline-offset-4 hover:text-cyan-300"
+                >
+                  View research plans and pricing
+                </Link>
+
+                <Link
+                  href="/regulatory/sebi-registration"
+                  className="inline-block text-sm font-bold text-cyan-400 underline underline-offset-4 hover:text-cyan-300"
+                >
+                  View registration status
+                </Link>
+              </div>
             </div>
           </div>
         </section>

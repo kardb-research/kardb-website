@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/PageShell";
@@ -6,14 +5,14 @@ import PageShell from "@/components/PageShell";
 export const metadata: Metadata = {
   title: "Research Reports | KARDB",
   description:
-    "Explore KARDB's proposed company research framework and report transparency approach.",
+    "Explore KARDB's equity research reports, analytical approach and report transparency principles.",
   alternates: {
     canonical: "https://kardb.com/reports",
   },
   openGraph: {
     title: "Research Reports | KARDB",
     description:
-      "Explore KARDB's research framework and report transparency approach.",
+      "Explore KARDB's equity research approach and report transparency principles.",
     url: "https://kardb.com/reports",
     siteName: "KARDB",
     type: "website",
@@ -22,7 +21,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Research Reports | KARDB",
     description:
-      "Explore KARDB's research framework and report transparency approach.",
+      "Explore KARDB's equity research approach and report transparency principles.",
   },
 };
 
@@ -45,67 +44,115 @@ export default function ReportsPage() {
             </h1>
 
             <p className="mt-7 max-w-3xl text-base leading-8 text-slate-300 md:text-lg">
-              This section introduces the KARDB research presentation
-              approach, report structure and transparency principles.
+              KARDB research reports bring together company fundamentals,
+              financial performance, valuation, industry context and
+              relevant market behaviour in a structured format.
             </p>
 
             <p className="mt-5 max-w-3xl text-sm leading-7 text-slate-400">
-              Reports and research material should be read with their
-              publication dates, underlying information, assumptions,
-              limitations and relevant disclosures.
+              Each report should be read with its publication date,
+              underlying information, assumptions, limitations, risks
+              and applicable disclosures.
             </p>
 
-            <div className="mt-9">
+            <div className="mt-9 flex flex-wrap gap-4">
               <Link
                 href="/methodology"
                 className="inline-block rounded-lg border border-slate-700 px-6 py-3 text-sm font-semibold text-white transition hover:border-cyan-400"
               >
                 View Methodology
               </Link>
+
+              <Link
+                href="/pricing"
+                className="inline-block rounded-lg bg-cyan-400 px-6 py-3 text-sm font-bold text-slate-950 transition hover:bg-cyan-300"
+              >
+                View Research Plans
+              </Link>
             </div>
           </div>
         </section>
 
-        {/* Paid Research Status */}
+        {/* Research Services */}
         <section className="bg-slate-950">
           <div className="mx-auto max-w-6xl px-6 py-16 md:py-20">
             <p className="text-xs font-bold tracking-[0.25em] text-cyan-400">
-              RESEARCH SERVICE AVAILABILITY
+              RESEARCH SERVICES
             </p>
 
             <h2 className="mt-4 text-3xl font-bold md:text-4xl">
-              Subscription research services.
+              Structured company research.
             </h2>
 
             <p className="mt-5 max-w-3xl text-sm leading-7 text-slate-400 md:text-base">
-              Paid research subscriptions and regulated Research Analyst
-              services are not currently being offered by KARDB.
-              Information about future service availability will be
-              communicated through the platform when applicable.
+              KARDB provides equity research services through subscription
+              offerings and individual research assignments, subject to
+              applicable client KYC, service terms, disclosures and
+              client consent requirements.
             </p>
 
-            <div className="mt-9 rounded-2xl border border-amber-500/30 bg-amber-500/5 p-7 md:p-9">
-              <p className="text-xs font-bold tracking-[0.2em] text-amber-400">
-                REGULATORY STATUS
+            <div className="mt-9 grid gap-5 md:grid-cols-2">
+              <article className="rounded-2xl border border-slate-800 bg-slate-900/50 p-7">
+                <h3 className="text-lg font-bold text-white">
+                  Subscription research
+                </h3>
+                <p className="mt-3 text-sm leading-7 text-slate-400">
+                  Subscription plans include the research services and
+                  deliverables described in the applicable plan, together
+                  with KARDB Market Brief and Economic Intelligence.
+                </p>
+              </article>
+
+              <article className="rounded-2xl border border-slate-800 bg-slate-900/50 p-7">
+                <h3 className="text-lg font-bold text-white">
+                  Individual research reports
+                </h3>
+                <p className="mt-3 text-sm leading-7 text-slate-400">
+                  Individual research reports are available as separate
+                  offerings, subject to the scope, applicable fees,
+                  service terms and required client onboarding.
+                </p>
+              </article>
+            </div>
+
+            <div className="mt-8 rounded-2xl border border-cyan-400/30 bg-cyan-400/5 p-7 md:p-9">
+              <p className="text-xs font-bold tracking-[0.2em] text-cyan-400">
+                REGISTRATION &amp; CLIENT ONBOARDING
               </p>
 
               <h3 className="mt-4 text-2xl font-bold text-white">
-                Platform under development
+                Independent SEBI-registered research practice.
               </h3>
 
               <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
-                KARDB has not been granted SEBI registration as a Research
-                Analyst as of 21 November 2026. The platform is under
-                development. KARDB is not currently offering paid research
-                subscriptions or regulated Research Analyst services.
+                KARDB Equity Research is registered with the Securities and
+                Exchange Board of India (SEBI) as a Research Analyst
+                (SEBI Registration No. INH000033293) and enlisted with
+                BSE Limited (BSE Enlistment No. 7839). Both registration
+                and enlistment are effective from 17 December 2026.
               </p>
 
-              <Link
-                href="/regulatory/sebi-registration"
-                className="mt-6 inline-block text-sm font-bold text-cyan-400 underline underline-offset-4 hover:text-cyan-300"
-              >
-                View registration status
-              </Link>
+              <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
+                Research services are provided after completion of
+                applicable onboarding requirements, including client KYC,
+                service documentation, disclosures and consent.
+              </p>
+
+              <div className="mt-6 flex flex-wrap gap-5">
+                <Link
+                  href="/pricing"
+                  className="inline-block text-sm font-bold text-cyan-400 underline underline-offset-4 hover:text-cyan-300"
+                >
+                  View research plans and pricing
+                </Link>
+
+                <Link
+                  href="/regulatory/sebi-registration"
+                  className="inline-block text-sm font-bold text-cyan-400 underline underline-offset-4 hover:text-cyan-300"
+                >
+                  View registration details
+                </Link>
+              </div>
             </div>
           </div>
         </section>

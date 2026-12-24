@@ -110,13 +110,7 @@ export default function HomePage() {
                     Regulatory Status Disclosure
                   </h2>
 
-                  <p className="mt-1 max-w-4xl text-sm leading-6 text-slate-300">
-                    KARDB has not been granted SEBI registration as a Research
-                    Analyst as of 21 November 2026. The platform is under
-                    development. KARDB is not currently offering paid
-                    research subscriptions or regulated Research Analyst
-                    services.
-                  </p>
+                  <p className="mt-1 max-w-4xl text-sm leading-6 text-slate-300">KARDB Equity Research is registered with the Securities and Exchange Board of India (SEBI) as a Research Analyst (SEBI Registration No. INH000033293) and enlisted with BSE Limited (BSE Enlistment No. 7839). Both registration and enlistment are effective from 17 December 2026.</p>
                 </div>
               </div>
 
@@ -152,9 +146,9 @@ export default function HomePage() {
               </h1>
 
               <p className="mt-7 max-w-xl text-lg leading-8 text-slate-400">
-                A structured equity research platform being developed to
-                bring business analysis, financial performance, valuation,
-                industry context and market behaviour together.
+                Independent equity research bringing together business
+                analysis, financial performance, valuation, industry context
+                and market behaviour for informed investment research.
               </p>
 
               <div className="mt-9 flex flex-wrap gap-4">
@@ -174,8 +168,8 @@ export default function HomePage() {
               </div>
 
               <p className="mt-5 text-xs leading-6 text-slate-300">
-                Platform development and educational demonstration only.
-                No paid research service is currently being offered.
+                Research services are provided subject to applicable client
+                KYC, service terms, disclosures and consent requirements.
               </p>
             </div>
 
@@ -219,10 +213,10 @@ export default function HomePage() {
 
               <p className="mt-6 text-lg leading-8 text-slate-400">
                 Understanding a company requires more than looking at its
-                share price or one financial ratio. KARDB's developing
-                framework brings together different dimensions of a
-                business to build a structured picture of its financial
-                and operating performance.
+                share price or one financial ratio. KARDB's research framework
+                brings together different dimensions of a business to build
+                a structured picture of its financial and operating
+                performance.
               </p>
             </div>
 
@@ -271,9 +265,9 @@ export default function HomePage() {
               </h2>
 
               <p className="mt-6 text-lg leading-8 text-slate-400">
-                The proposed KARDB research framework follows a sequence
-                designed to organise information, examine financial
-                performance and communicate findings clearly.
+                KARDB's research process follows a structured sequence
+                to organise information, examine financial performance
+                and communicate findings clearly.
               </p>
             </div>
 
@@ -337,10 +331,9 @@ export default function HomePage() {
 
               <div className="mt-8 space-y-5 text-base leading-8 text-slate-400">
                 <p>
-                  KARDB is being developed with the objective of creating
-                  a structured approach to understanding businesses through
-                  financial information, company fundamentals and market
-                  context.
+                  KARDB Equity Research applies a structured approach
+                  to understanding businesses through financial information,
+                  company fundamentals and market context.
                 </p>
 
                 <p>
@@ -351,8 +344,8 @@ export default function HomePage() {
                 </p>
 
                 <p>
-                  The aim is to build a platform where research processes,
-                  assumptions and limitations can be communicated clearly.
+                  KARDB aims to communicate research processes,
+                  assumptions and limitations clearly and transparently.
                 </p>
               </div>
 
@@ -381,10 +374,10 @@ export default function HomePage() {
                   </h2>
 
                   <p className="mt-5 max-w-2xl leading-8 text-slate-400">
-                    A sample report is available to demonstrate the
-                    proposed research presentation and analytical
-                    structure. It is fictional educational material,
-                    not a live research recommendation or investment advice.
+                    The sample report demonstrates KARDB's research
+                    presentation and analytical structure. It is fictional
+                    illustrative material, not a live research recommendation
+                    or personalised investment advice.
                   </p>
                 </div>
 

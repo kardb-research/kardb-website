@@ -1,18 +1,17 @@
-
 import type { Metadata } from "next";
 import ContentPage, { InfoBlock } from "@/components/ContentPage";
 
 export const metadata: Metadata = {
   title: "Most Important Terms & Conditions (MITC) | KARDB",
   description:
-    "KARDB's preparatory MITC disclosure covering research services, fee limits, advance fees, refunds, payment methods, conflicts of interest and investment risks.",
+    "Important client terms for KARDB Equity Research, including research service scope, fees, risks, conflicts, payment safeguards and grievance escalation.",
   alternates: {
     canonical: "https://kardb.com/regulatory/mitc",
   },
   openGraph: {
     title: "Most Important Terms & Conditions (MITC) | KARDB",
     description:
-      "Review the SEBI Research Analyst MITC framework and KARDB's current registration status.",
+      "Review important client terms and regulatory disclosures for KARDB Equity Research.",
     url: "https://kardb.com/regulatory/mitc",
     siteName: "KARDB",
     type: "website",
@@ -21,7 +20,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Most Important Terms & Conditions (MITC) | KARDB",
     description:
-      "KARDB's preparatory MITC disclosure and current regulatory status.",
+      "Important client terms and regulatory disclosures for KARDB Equity Research.",
   },
 };
 
@@ -33,188 +32,117 @@ export default function Page() {
     <ContentPage
       eyebrow="INVESTOR TERMS"
       title="Most Important Terms & Conditions"
-      intro="This page presents the MITC framework prescribed for SEBI-registered Research Analysts. It is provided for investor awareness and is not currently an operative client agreement or an offer of research services by KARDB."
+      intro="These important terms summarise key conditions relevant to KARDB Equity Research services. They are to be read together with the client agreement, the full terms and conditions, fee disclosures, risk disclosures and other documents shared during onboarding. The applicable documents will be provided to the client for review and consent before research services commence."
     >
-      <InfoBlock title="Important notice — KARDB's current status">
-        <div className="rounded-xl border border-amber-500/40 bg-amber-500/5 p-5">
-          <p className="font-semibold text-amber-400">
-            KARDB is not currently registered with SEBI as a Research Analyst.
+      <InfoBlock title="KARDB Equity Research — registration details">
+        <div className="rounded-xl border border-slate-700 p-5">
+          <p className="font-semibold text-cyan-400">
+            SEBI-registered Research Analyst
           </p>
-          <p className="mt-3">
-            As of 21 November 2026, KARDB has not been granted
-            SEBI Research Analyst registration. The platform is
-            under development and is not currently offering paid
-            research subscriptions or regulated Research Analyst
-            services.
-          </p>
-          <p className="mt-3">
-            No client is being onboarded for regulated research
-            services and no research subscription fee is being
-            collected under this preparatory MITC page.
-          </p>
-          <p className="mt-3">
-            The disclosures below describe the regulatory
-            framework. They do not represent that KARDB is
-            registered, authorised or currently providing
-            Research Analyst services.
+          <p className="mt-2">SEBI Registration No.: INH000033293</p>
+          <p>SEBI Certificate No.: 2527</p>
+          <p>BSE Enlistment No.: 7839</p>
+          <p>Registration and enlistment effective from 17 December 2026.</p>
+          <p className="mt-3 text-sm text-slate-400">
+            SEBI registration, BSE enlistment and NISM certification do not
+            guarantee the performance of the Research Analyst or assure
+            returns to a client.
           </p>
         </div>
       </InfoBlock>
 
-      <InfoBlock title="1. Research service — no trade execution">
+      <InfoBlock title="1. Research services and no trade execution">
         <p>
-          These terms and the consent obtained on them relate
-          to research services provided by a Research Analyst.
+          These terms and the consent obtained relate to research services
+          provided by KARDB Equity Research as a SEBI-registered Research
+          Analyst.
         </p>
         <p className="mt-3">
-          A Research Analyst cannot execute or carry out any
-          purchase or sale transaction on behalf of a client.
-          Clients should not permit a Research Analyst to
-          execute trades on their behalf.
+          KARDB does not execute or carry out purchase or sale transactions
+          on behalf of clients. Clients must not permit KARDB to execute
+          trades on their behalf.
         </p>
       </InfoBlock>
 
-      <InfoBlock title="2. Research fees and prescribed fee limits">
+      <InfoBlock title="2. Research fees and fee ceiling">
         <p>
-          Fees charged by a Research Analyst are subject to
-          the maximum amount prescribed by SEBI and the
-          Research Analyst Administration and Supervisory
-          Body (RAASB), as applicable.
+          Fees charged for research services are subject to the applicable
+          SEBI and Research Analyst Administration and Supervisory Body
+          (RAASB) requirements. The published KARDB fees are available on
+          the Fees and Pricing pages.
         </p>
-
         <div className="mt-4 rounded-xl border border-slate-700 p-4">
           <p className="font-semibold text-cyan-400">
-            Current prescribed fee ceiling
+            Applicable annual fee ceiling
           </p>
-          <p className="mt-2 text-2xl font-bold">
-            ₹1,51,000 per annum
-          </p>
+          <p className="mt-2 text-2xl font-bold">₹1,51,000 per annum</p>
           <p className="mt-2">
-            Per family of an individual or HUF client, for
-            all research services of the Research Analyst.
+            Per family of an individual or HUF client for all research
+            services of the Research Analyst, where the applicable fee
+            provisions apply.
+          </p>
+          <p className="mt-3 text-sm text-slate-400">
+            The fee ceiling excludes applicable statutory charges. The
+            specified fee ceiling does not apply in the same manner to
+            non-individual clients and accredited investors.
           </p>
         </div>
-
-        <ul className="mt-4 list-disc space-y-2 pl-5">
-          <li>
-            The prescribed fee ceiling excludes applicable
-            statutory charges.
-          </li>
-          <li>
-            The fee ceiling and related fee provisions apply
-            to individual and HUF clients who are not
-            accredited investors.
-          </li>
-          <li>
-            The specified fee provisions do not apply in
-            the same manner to non-individual clients and
-            accredited investors.
-          </li>
-          <li>
-            Fee terms for non-individual clients, accredited
-            investors and applicable institutional clients
-            are governed by bilaterally negotiated
-            contractual terms.
-          </li>
-          <li>
-            The fee ceiling may be revised by RAASB in
-            accordance with the applicable regulatory
-            framework.
-          </li>
-        </ul>
-
-        <p className="mt-4 text-sm text-slate-400">
-          The applicable fee ceiling and client classification
-          must be verified again before any future service
-          is launched.
+        <p className="mt-4">
+          Fees paid by an eligible individual/HUF client for KARDB research
+          services are considered together for the applicable family-level
+          annual ceiling. Individual reports and subscription services are
+          not separate fee-ceiling allowances.
+        </p>
+        <p className="mt-4">
+          <a href="/regulatory/fees" className={linkClass}>
+            View Research Fee Disclosure
+          </a>
+          <span className="mx-2 text-slate-500">|</span>
+          <a href="/pricing" className={linkClass}>
+            View KARDB Pricing
+          </a>
         </p>
       </InfoBlock>
 
-      <InfoBlock title="3. Advance fee — regulatory clarification required">
+      <InfoBlock title="3. Advance fees, termination and refunds">
         <p>
-          The fee provisions in paragraph 1.9(f) of the
-          SEBI Research Analysts Master Circular dated
-          6 February 2026 state that a Research Analyst
-          may collect advance fees, if agreed by the client,
-          for a period not exceeding one year.
-        </p>
-
-        <div className="mt-4 rounded-xl border border-amber-500/40 bg-amber-500/5 p-4">
-          <p className="font-semibold text-amber-400">
-            Important inconsistency in the published MITC text
-          </p>
-          <p className="mt-2">
-            Annexure B of the same Master Circular reproduces
-            the standardised MITC wording referring to an
-            advance period of one quarter, while paragraph
-            1.9(f) specifies a maximum of one year.
-          </p>
-          <p className="mt-2">
-            This page deliberately identifies both statements.
-            The final operative MITC and client agreement
-            must be checked with a qualified compliance
-            professional against the applicable SEBI
-            directions before onboarding.
-          </p>
-        </div>
-
-        <p className="mt-4">
-          No advance fee is currently being accepted by
-          KARDB.
-        </p>
-      </InfoBlock>
-
-      <InfoBlock title="4. Premature termination and refunds">
-        <p>
-          Under the applicable fee framework, where research
-          services are terminated prematurely in accordance
-          with the agreed terms, the client is entitled to
-          a proportionate refund of fees for the unexpired
-          service period.
-        </p>
-        <ul className="mt-3 list-disc space-y-2 pl-5">
-          <li>
-            The refund relates to the eligible unexpired
-            period of the service.
-          </li>
-          <li>
-            A Research Analyst shall not charge a breakage
-            fee where the prescribed provision applies.
-          </li>
-          <li>
-            The final client agreement should explain the
-            cancellation and refund procedure.
-          </li>
-        </ul>
-        <p className="mt-4">
-          These provisions describe the future regulatory
-          framework. KARDB is not currently accepting paid
-          research subscriptions.
-        </p>
-      </InfoBlock>
-
-      <InfoBlock title="5. Permitted payment modes and CeFCoM">
-        <p>
-          The prescribed framework permits payment through
-          specified modes such as:
-        </p>
-        <ul className="mt-3 list-disc space-y-2 pl-5">
-          <li>Cheque.</li>
-          <li>Online bank transfer.</li>
-          <li>UPI and other permitted electronic modes.</li>
-        </ul>
-        <p className="mt-3">
-          Cash payment is not permitted under the
-          prescribed MITC.
-        </p>
-        <p className="mt-4">
-          Clients may also be provided guidance on the
-          optional Centralised Fee Collection Mechanism
-          for Investment Advisers and Research Analysts
-          (CeFCoM), managed by BSE Limited, the recognised
-          RAASB referred to in the current framework.
+          Advance fees may be collected only where permitted by the
+          applicable SEBI framework and agreed to by the client. The
+          applicable advance-payment period and conditions will be stated
+          in the client agreement and payment communication.
         </p>
         <p className="mt-3">
+          If Research Analyst services are terminated prematurely by
+          either the client or the Research Analyst, the client is entitled
+          to seek a proportionate refund for the unexpired service period,
+          in accordance with the applicable regulatory provisions and
+          agreed terms.
+        </p>
+        <p className="mt-3">
+          No breakage fee will be charged where prohibited by the applicable
+          SEBI provisions. The client agreement will describe the
+          cancellation and refund process.
+        </p>
+      </InfoBlock>
+
+      <InfoBlock title="4. Payment methods and CeFCoM">
+        <p>
+          Fees may be paid through permitted modes such as cheque, online
+          bank transfer, UPI and other permitted electronic payment modes.
+          Cash payment is not allowed under the prescribed MITC.
+        </p>
+        <p className="mt-3">
+          Clients may optionally use the Centralised Fee Collection
+          Mechanism for Investment Advisers and Research Analysts (CeFCoM),
+          managed by BSE Limited, the recognised RAASB.
+        </p>
+        <p className="mt-3">
+          KARDB will provide verified payment instructions during client
+          onboarding. Online checkout and automatic subscription activation
+          are not enabled on the website. Clients should verify the
+          beneficiary details before making payment.
+        </p>
+        <p className="mt-4">
           <a
             href="https://www.bseindia.com/"
             target="_blank"
@@ -226,143 +154,174 @@ export default function Page() {
         </p>
       </InfoBlock>
 
-      <InfoBlock title="6. Conflicts of interest">
+      <InfoBlock title="5. Conflicts of interest">
         <p>
-          A Research Analyst is required to comply with
-          applicable SEBI and RAASB regulations, circulars
-          and directions concerning the identification,
-          disclosure and mitigation of actual or potential
-          conflicts of interest.
+          KARDB is required to comply with applicable SEBI and RAASB
+          regulations, circulars and directions concerning identification,
+          disclosure and mitigation of actual or potential conflicts of
+          interest.
         </p>
         <p className="mt-3">
-          The Research Analyst is expected to promptly
-          inform the client about any conflict of interest
-          that may affect the research services being
-          provided.
+          KARDB will make relevant conflict-of-interest disclosures in
+          research reports and other client communications, as applicable,
+          and will inform clients of conflicts that may affect the research
+          services.
         </p>
         <p className="mt-4">
-          Relevant conflict disclosures and safeguards
-          will be described in the final service terms
-          and applicable research disclosures.
+          <a href="/regulatory/conflict" className={linkClass}>
+            View Conflict of Interest Disclosure
+          </a>
         </p>
       </InfoBlock>
 
-      <InfoBlock title="7. No assured or guaranteed returns">
+      <InfoBlock title="6. No assured or guaranteed returns">
         <p>
-          Assured, guaranteed or fixed-return schemes,
-          or schemes of a similar prohibited nature,
-          cannot be offered as Research Analyst services.
+          Assured, guaranteed or fixed-return schemes, or schemes of a
+          similar prohibited nature, are not offered by KARDB.
         </p>
         <p className="mt-3">
-          Research recommendations do not assure any
-          particular return, profit or investment outcome.
+          KARDB does not guarantee returns, profits, accuracy or
+          risk-free investments from the use of its research services.
+          Registration and enlistment do not assure any investment outcome.
         </p>
       </InfoBlock>
 
-      <InfoBlock title="8. Research limitations and investment risks">
+      <InfoBlock title="7. Research limitations and investment risks">
         <ul className="list-disc space-y-3 pl-5">
           <li>
-            Research opinions, projections and estimates
-            are based on the available information and
-            assumptions as of the date of preparation
-            or publication.
+            Research opinions, projections and estimates are based on
+            information available and assumptions made as of the date of
+            preparation or publication.
           </li>
           <li>
-            Actual market conditions and company
-            performance may differ from assumptions
-            and estimates.
+            Actual market conditions and company performance may differ
+            from assumptions, estimates and expectations.
           </li>
           <li>
-            Securities investments are subject to market
-            risks, including possible loss of capital.
+            Investments in securities are subject to market risks,
+            including possible loss of capital.
           </li>
           <li>
-            Research services cannot guarantee accuracy,
-            profits or risk-free investments.
+            Past performance is not a reliable indicator of future
+            performance.
           </li>
           <li>
-            Clients should use their own judgement and
-            assessment before relying on research
-            conclusions.
+            Clients should read the research report, assess the risks and
+            use their own judgement before making an investment decision.
           </li>
         </ul>
       </InfoBlock>
 
-      <InfoBlock title="9. Client terms, disclosure and consent">
+      <InfoBlock title="8. Client agreement, disclosure, KYC and consent">
         <p>
-          Under the applicable Research Analyst framework,
-          the Research Analyst must disclose the terms
-          and conditions of research services to the
-          client and obtain the required consent.
+          Before research services commence, KARDB will provide the
+          applicable terms and conditions, including the standardised
+          Most Important Terms and Conditions (MITC), fee information and
+          relevant risk and conflict disclosures, and obtain the required
+          client consent in a legally acceptable and recordable manner.
         </p>
         <p className="mt-3">
-          Neither research services should be rendered
-          nor fees charged until the required client
-          consent has been obtained, subject to the
-          applicable regulatory exceptions.
+          Applicable KYC requirements must be completed for fee-paying
+          clients. KRA registration of the intermediary does not replace
+          the requirement to complete and verify each client's KYC.
         </p>
         <p className="mt-3">
-          The final onboarding process will include
-          applicable service terms, fee information,
-          risk disclosures and required client
-          declarations.
-        </p>
-        <p className="mt-3">
-          Applicable KYC requirements must also be
-          followed for fee-paying clients.
+          Research services will not commence and fees will not be charged
+          before the required client consent and applicable onboarding
+          requirements have been completed, subject to regulatory
+          provisions and exceptions.
         </p>
       </InfoBlock>
 
-      <InfoBlock title="10. Official regulatory references">
+      <InfoBlock title="9. Grievance redressal and escalation">
         <p>
-          This page is based primarily on the following
-          official SEBI documents:
+          Clients should first raise any grievance directly with KARDB
+          using the contact details published on the website and the
+          grievance redressal process.
         </p>
-
+        <p className="mt-3">
+          If the grievance is not resolved satisfactorily, clients may
+          escalate it through SEBI's SCORES platform and, where applicable,
+          the Online Dispute Resolution (ODR) mechanism.
+        </p>
         <p className="mt-4">
+          <a href="/regulatory/grievance" className={linkClass}>
+            View Grievance Redressal and Escalation Matrix
+          </a>
+        </p>
+        <p className="mt-3">
+          <a
+            href="https://scores.sebi.gov.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={linkClass}
+          >
+            SEBI SCORES
+          </a>
+          <span className="mx-2 text-slate-500">|</span>
+          <a
+            href="https://smartodr.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={linkClass}
+          >
+            SMART ODR
+          </a>
+        </p>
+      </InfoBlock>
+
+      <InfoBlock title="10. Client contact details and account security">
+        <p>
+          Clients should keep their contact details, including email
+          address and mobile number, updated with KARDB.
+        </p>
+        <div className="mt-4 rounded-xl border border-slate-700 p-4">
+          <p className="font-semibold text-cyan-400">
+            Never share confidential credentials
+          </p>
+          <p className="mt-2">
+            KARDB will never ask clients to share passwords, login
+            credentials or one-time passwords (OTPs) for their trading
+            accounts, demat accounts or bank accounts. Clients must never
+            share these credentials with anyone.
+          </p>
+        </div>
+      </InfoBlock>
+
+      <InfoBlock title="11. Official regulatory references">
+        <p>
+          The standardised MITC for Research Analysts was prescribed by
+          SEBI through its circular dated 17 February 2025. The SEBI Master
+          Circular for Research Analysts dated 6 February 2026 consolidates
+          relevant regulatory requirements and references the MITC.
+        </p>
+        <p className="mt-4">
+          <a
+            href="https://www.sebi.gov.in/legal/circulars/feb-2025/most-important-terms-and-conditions-mitc-for-research-analysts_91965.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={linkClass}
+          >
+            SEBI MITC Circular for Research Analysts — 17 February 2025
+          </a>
+        </p>
+        <p className="mt-3">
           <a
             href="https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1770375507051.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className={linkClass}
           >
-            SEBI Research Analysts Master Circular — 6 February 2026
+            SEBI Master Circular for Research Analysts — 6 February 2026
           </a>
         </p>
-        <p className="mt-2 text-sm text-slate-400">
-          Relevant provisions: paragraph 1.9, paragraph
-          1.12 and Annexure B, including the MITC section.
-        </p>
-
-        <p className="mt-4">
-          <a
-            href="https://www.sebi.gov.in/web/?file=https%3A%2F%2Fwww.sebi.gov.in%2Fsebi_data%2Fattachdocs%2Ffeb-2025%2F1739794284694.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={linkClass}
-          >
-            SEBI Circular on MITC for Research Analysts — 17 February 2025
-          </a>
-        </p>
-
-        <p className="mt-4">
-          <a
-            href="https://www.sebi.gov.in/sebi_data/attachdocs/may-2025/1748432376099.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={linkClass}
-          >
-            SEBI Bulletin — April 2025 advance-fee relaxation
-          </a>
-        </p>
-
-        <p className="mt-5 text-sm text-slate-400">
-          This page is an informational and preparatory
-          disclosure. It is not an executed client agreement,
-          a representation of SEBI registration or confirmation
-          that KARDB has implemented all applicable
-          regulatory requirements. Applicable laws,
-          regulations, circulars and directions prevail.
+        <p className="mt-4 text-sm text-slate-400">
+          This webpage is a summary for investor information and does not
+          replace the complete client agreement, standardised MITC or
+          disclosures that are provided to and accepted by the client
+          during onboarding. The signed or otherwise validly consented
+          client documents and applicable laws, regulations, circulars
+          and directions govern the relationship.
         </p>
       </InfoBlock>
     </ContentPage>

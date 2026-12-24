@@ -1,19 +1,18 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/PageShell";
 
 export const metadata: Metadata = {
-  title: "About KARDB | Equity Research",
+  title: "About KARDB | SEBI Registered Equity Research Analyst",
   description:
-    "Discover KARDB's purpose, research philosophy and structured approach to business and financial analysis.",
+    "Learn about KARDB Equity Research, its independent research philosophy, analytical framework and SEBI registration details.",
   alternates: {
     canonical: "https://kardb.com/about",
   },
   openGraph: {
     title: "About KARDB | Equity Research",
     description:
-      "Learn about KARDB's research philosophy, analytical framework and commitment to transparent research communication.",
+      "Explore KARDB's research philosophy, analytical framework and commitment to transparent equity research.",
     url: "https://kardb.com/about",
     siteName: "KARDB",
     type: "website",
@@ -81,10 +80,12 @@ export default function AboutPage() {
             </h1>
 
             <p className="mt-7 max-w-3xl text-base leading-8 text-slate-300 md:text-lg">
-              KARDB is a developing equity research platform designed to
-              organise financial information, examine company fundamentals
-              and communicate analytical findings through a structured
-              research framework.
+              KARDB Equity Research is an independent equity research
+              practice focused on structured company analysis, financial
+              performance, business fundamentals, valuation and market
+              behaviour. Its research approach combines fundamental and
+              technical analysis to assess listed companies through a
+              disciplined and transparent analytical framework.
             </p>
 
             <p className="mt-5 max-w-3xl text-sm leading-7 text-slate-400">
@@ -134,10 +135,9 @@ export default function AboutPage() {
               </p>
 
               <p>
-                KARDB is being developed around this broader approach.
-                Its framework aims to bring relevant business, financial,
-                comparative and market information together in a consistent
-                research structure.
+                KARDB follows this broader approach by bringing relevant
+                business, financial, comparative and market information
+                together in a consistent research structure.
               </p>
 
               <p>
@@ -161,8 +161,8 @@ export default function AboutPage() {
             </h2>
 
             <p className="mt-5 max-w-2xl text-sm leading-7 text-slate-400">
-              These principles describe the research philosophy that guides
-              the development of the KARDB platform.
+              These principles define the research philosophy and analytical
+              discipline followed by KARDB Equity Research.
             </p>
 
             <div className="mt-10 grid gap-5 md:grid-cols-2">
@@ -201,7 +201,7 @@ export default function AboutPage() {
               </h2>
 
               <p className="mt-5 text-sm leading-7 text-slate-400">
-                The proposed KARDB framework brings together different
+                KARDB's research framework brings together different
                 dimensions of company and market analysis. The relevance
                 of each area depends on the company, available information
                 and research objective.
@@ -255,15 +255,24 @@ export default function AboutPage() {
               </p>
 
               <p>
-                KARDB aims to communicate its research framework,
-                information sources, relevant assumptions and potential
-                limitations clearly as the platform develops.
+                KARDB communicates its research framework, information
+                sources, relevant assumptions and potential limitations
+                to support transparent research communication.
               </p>
 
               <p>
-                The availability of a research framework or educational
+                Research recommendations, where issued, are subject to their
+                stated rationale, risks, assumptions, investment horizon and
+                other disclosures. Educational material or an illustrative
                 demonstration does not by itself constitute a research
-                recommendation or investment advice.
+                recommendation.
+              </p>
+
+              <p>
+                Equity investments are subject to market risks. No return
+                or investment outcome is assured, and investors should make
+                decisions after considering their own financial
+                circumstances and risk tolerance.
               </p>
             </div>
 
@@ -285,21 +294,53 @@ export default function AboutPage() {
               </p>
 
               <h2 className="mt-4 text-2xl font-bold text-white">
-                Platform under development
+                SEBI Registered Research Analyst
               </h2>
 
               <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
-                KARDB has not been granted SEBI registration as a Research
-                Analyst as of 21 November 2026. The platform is under
-                development. KARDB is not currently offering paid research
-                subscriptions or regulated Research Analyst services.
+                KARDB Equity Research, a proprietorship of Deepak Bhandari,
+                is registered with the Securities and Exchange Board of India
+                (SEBI) as a Research Analyst under Registration No.
+                INH000033293 and is enlisted with BSE Limited under Enlistment
+                No. 7839. The registration and enlistment are effective from
+                17 December 2026.
               </p>
+
+              <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
+                SEBI registration and BSE enlistment are regulatory
+                registrations and do not constitute an endorsement,
+                guarantee or assurance of investment performance.
+              </p>
+
+              <div className="mt-6 grid gap-4 text-sm text-slate-300 md:grid-cols-2">
+                <div>
+                  <span className="font-semibold text-white">
+                    Proprietor and Compliance Officer
+                  </span>
+                  <p className="mt-1">Deepak Bhandari</p>
+                </div>
+                <div>
+                  <span className="font-semibold text-white">
+                    Contact
+                  </span>
+                  <p className="mt-1">+91 7290983117</p>
+                </div>
+                <div className="md:col-span-2">
+                  <span className="font-semibold text-white">
+                    Registered Address
+                  </span>
+                  <p className="mt-1">
+                    105, Third Floor, A Block, Lok Vihar, Pitampura,
+                    Delhi – 110034
+                  </p>
+                </div>
+              </div>
 
               <Link
                 href="/regulatory/sebi-registration"
                 className="mt-6 inline-block text-sm font-bold text-cyan-400 underline underline-offset-4 hover:text-cyan-300"
               >
-                View registration status
+                View registration details
               </Link>
             </div>
           </div>

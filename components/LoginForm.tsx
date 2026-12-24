@@ -1,10 +1,11 @@
-
 "use client";
 
 import { useState, type FormEvent } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
+
+type OAuthProvider = "google" | "linkedin_oidc";
 
 export default function LoginForm() {
   const router = useRouter();
@@ -14,6 +15,34 @@ export default function LoginForm() {
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+  const [oauthLoading, setOauthLoading] = useState<OAuthProvider | null>(null);
+
+  async function handleOAuthSignIn(provider: OAuthProvider) {
+    setError("");
+    setOauthLoading(provider);
+
+    try {
+      const supabase = createClient();
+      const redirectTo = `${window.location.origin}/auth/callback?flow=oauth`;
+
+      const { error: oauthError } = await supabase.auth.signInWithOAuth({
+        provider,
+        options: {
+          redirectTo,
+        },
+      });
+
+      if (oauthError) {
+        setError(
+          `Unable to continue with ${provider === "google" ? "Google" : "LinkedIn"}. Please try again.`
+        );
+        setOauthLoading(null);
+      }
+    } catch {
+      setError("Something went wrong while starting social sign-in. Please try again.");
+      setOauthLoading(null);
+    }
+  }
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -93,6 +122,17 @@ export default function LoginForm() {
   const showExpiredMessage =
     searchParams.get("reason") === "subscription-expired";
 
+  const callbackError = searchParams.get("error");
+  const displayError =
+    error ||
+    (callbackError === "access-verification"
+      ? "We could not verify your KARDB account access. Please contact support."
+      : callbackError === "oauth-failed"
+        ? "Social sign-in could not be completed. Please try again."
+        : "");
+
+  const isBusy = loading || oauthLoading !== null;
+
   return (
     <section className="mx-auto max-w-md px-6 py-20">
       <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-8">
@@ -115,7 +155,48 @@ export default function LoginForm() {
           </div>
         )}
 
-        <form onSubmit={handleSubmit} className="mt-8 space-y-5">
+        <div className="mt-8 space-y-3">
+          <button
+            type="button"
+            onClick={() => handleOAuthSignIn("google")}
+            disabled={isBusy}
+            className="flex w-full items-center justify-center gap-3 rounded-lg border border-slate-700 bg-slate-950 px-4 py-3 text-sm font-semibold text-white transition hover:border-cyan-400 disabled:cursor-not-allowed disabled:opacity-50"
+          >
+            <span aria-hidden="true" className="text-base font-bold">
+              G
+            </span>
+            {oauthLoading === "google"
+              ? "Connecting to Google..."
+              : "Continue with Google"}
+          </button>
+
+          <button
+            type="button"
+            onClick={() => handleOAuthSignIn("linkedin_oidc")}
+            disabled={isBusy}
+            className="flex w-full items-center justify-center gap-3 rounded-lg border border-slate-700 bg-slate-950 px-4 py-3 text-sm font-semibold text-white transition hover:border-cyan-400 disabled:cursor-not-allowed disabled:opacity-50"
+          >
+            <span
+              aria-hidden="true"
+              className="rounded-sm bg-[#0A66C2] px-1.5 py-0.5 text-xs font-bold text-white"
+            >
+              in
+            </span>
+            {oauthLoading === "linkedin_oidc"
+              ? "Connecting to LinkedIn..."
+              : "Continue with LinkedIn"}
+          </button>
+        </div>
+
+        <div className="my-7 flex items-center gap-4">
+          <div className="h-px flex-1 bg-slate-800" />
+          <span className="text-xs uppercase tracking-wider text-slate-500">
+            Or sign in with email
+          </span>
+          <div className="h-px flex-1 bg-slate-800" />
+        </div>
+
+        <form onSubmit={handleSubmit} className="space-y-5">
           <label className="block text-sm text-slate-300">
             Email
             <input
@@ -124,6 +205,7 @@ export default function LoginForm() {
               autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
+              disabled={isBusy}
               className="mt-2 w-full rounded-lg border border-slate-700 bg-slate-950 px-4 py-3 outline-none focus:border-cyan-400"
               placeholder="you@example.com"
             />
@@ -137,6 +219,7 @@ export default function LoginForm() {
               autoComplete="current-password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
+              disabled={isBusy}
               className="mt-2 w-full rounded-lg border border-slate-700 bg-slate-950 px-4 py-3 outline-none focus:border-cyan-400"
               placeholder="Enter your password"
             />
@@ -151,15 +234,15 @@ export default function LoginForm() {
             </Link>
           </div>
 
-          {error && (
+          {displayError && (
             <p role="alert" className="text-sm text-red-400">
-              {error}
+              {displayError}
             </p>
           )}
 
           <button
             type="submit"
-            disabled={loading}
+            disabled={isBusy}
             className="w-full rounded-lg bg-cyan-400 px-4 py-3 font-bold text-slate-950 disabled:opacity-50"
           >
             {loading ? "Signing in..." : "Login"}

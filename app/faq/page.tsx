@@ -1,4 +1,4 @@
-
+﻿
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/PageShell";
@@ -6,14 +6,14 @@ import PageShell from "@/components/PageShell";
 export const metadata: Metadata = {
   title: "Frequently Asked Questions",
   description:
-    "Answers about KARDB, sample research material, future subscriptions, research methodology, investment risks, AI transparency and regulatory status.",
+    "Answers about KARDB research services, pricing, client onboarding, research methodology, investment risks, AI transparency and regulatory information.",
   alternates: {
     canonical: "https://kardb.com/faq",
   },
   openGraph: {
     title: "Frequently Asked Questions | KARDB",
     description:
-      "Understand KARDB's research framework, sample material, current availability and regulatory status.",
+      "Understand KARDB research services, available plans, client onboarding, sample material and regulatory information.",
     url: "https://kardb.com/faq",
     siteName: "KARDB",
     type: "website",
@@ -22,50 +22,50 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Frequently Asked Questions | KARDB",
     description:
-      "Answers about KARDB research, sample material, future access and regulatory information.",
+      "Answers about KARDB research services, pricing, onboarding and regulatory information.",
   },
 };
 
 const faqSections = [
   {
     title: "About KARDB",
-    description: "Understanding the platform and its current development status.",
+    description: "Learn about KARDB, its research services and regulatory status.",
     items: [
       {
         question: "What is KARDB?",
         answer:
-          "KARDB is being developed as an equity research platform focused on structured company and market analysis. Its proposed research framework covers business fundamentals, financial statements, financial ratios, peer and industry analysis, valuation, technical analysis and risk assessment.",
+          "KARDB Equity Research is an independent equity research practice focused on structured analysis of listed companies. Its research approach covers business fundamentals, financial statements, financial ratios, peer and industry analysis, valuation, technical analysis and investment risks."
       },
       {
         question: "What is the current status of KARDB?",
         answer:
-          "KARDB is under development. As of 21 November 2026, KARDB has not been granted SEBI registration as a Research Analyst. It is not currently offering paid research subscriptions or regulated Research Analyst services.",
+          "KARDB Equity Research is an active, independent equity research practice providing research services to retail and HNI investors. KARDB is registered with SEBI as a Research Analyst (SEBI Registration No. INH000033293) and enlisted with BSE Limited (BSE Enlistment No. 7839). Both are effective from 17 December 2026. Available research plans and fees are listed on the Pricing page."
       },
       {
         question: "Is KARDB registered with SEBI?",
         answer:
-          "No. KARDB has not been granted SEBI registration as a Research Analyst as of 21 November 2026. Users should not interpret the website, sample material or proposed research framework as evidence of SEBI registration.",
+          "Yes. KARDB Equity Research is registered with SEBI as a Research Analyst (SEBI Registration No. INH000033293) and enlisted with BSE Limited (BSE Enlistment No. 7839), effective from 17 December 2026. Registration does not imply SEBI endorsement or guarantee investment performance.",
       },
       {
         question: "Who is KARDB designed for?",
         answer:
-          "The platform is being designed for people interested in understanding companies, financial performance, valuation methods, industry conditions and market behaviour through structured research.",
+          "KARDB serves retail and high-net-worth investors seeking structured information and independent research on listed companies, financial performance, valuation, industry conditions and market behaviour."
       },
     ],
   },
   {
     title: "Research and Sample Material",
-    description: "Understanding the proposed research framework and illustrative content.",
+    description: "Learn about KARDB research coverage, methodology and sample material.",
     items: [
       {
         question: "What does KARDB research aim to cover?",
         answer:
-          "The proposed framework includes business analysis, revenue and profitability, balance sheet and cash flow assessment, working capital, financial ratios, peer comparison, industry analysis, valuation, technical analysis and risk assessment. The relevance of each area may vary according to the research objective and available information.",
+          "KARDB's research framework covers business analysis, revenue and profitability, balance sheet and cash flow assessment, working capital, financial ratios, peer comparison, industry analysis, valuation, technical analysis and risk assessment. The relevance of each area depends on the company and research objective."
       },
       {
         question: "What is sample research material?",
         answer:
-          "Sample research material is illustrative content intended to demonstrate the proposed structure, analytical approach and presentation style of KARDB. It should not be treated as a live research subscription, a current investment recommendation or a promise of future performance.",
+          "Sample research material is illustrative content intended to demonstrate KARDB's research format, analytical approach and presentation style. It is not a live research recommendation or a promise of future performance. Any actual research recommendation will be clearly identified and accompanied by applicable disclosures.",
       },
       {
         question: "Does sample material constitute investment advice?",
@@ -75,23 +75,23 @@ const faqSections = [
       {
         question: "What is the difference between a sample report and a research report service?",
         answer:
-          "A sample report demonstrates a possible research format. A research report service involves an actual research offering with its applicable scope, disclosures, terms and regulatory requirements. KARDB is not currently offering regulated Research Analyst services.",
+          "A sample report demonstrates the research format and analytical approach. A published research report is an actual research communication prepared in accordance with applicable SEBI Research Analyst regulations, including relevant disclosures, terms and risk information. Sample material should not be treated as a live recommendation unless expressly identified as one."
       },
       {
         question: "Does KARDB use technical analysis?",
         answer:
-          "Technical analysis is included in the proposed methodology. It may examine price trends, market structure, support and resistance, moving averages, momentum, volume, breakouts, pullbacks and other price-action concepts. Technical indicators and chart patterns cannot guarantee future price movements.",
+          "KARDB's research methodology includes technical analysis, which may examine price trends, market structure, support and resistance, moving averages, momentum, volume, breakouts, pullbacks and other price-action concepts. Technical indicators and chart patterns cannot guarantee future price movements."
       },
     ],
   },
   {
     title: "Accounts and Subscriptions",
-    description: "Clarifying account access, sample content and future commercial plans.",
+    description: "Information about research plans, client accounts, KYC and onboarding.",
     items: [
       {
         question: "Are paid KARDB subscriptions currently available?",
         answer:
-          "No. Paid research subscriptions are not currently being offered, and KARDB is not accepting subscription payments through this website. Future access options and pricing will be communicated only when the platform is ready to offer applicable services.",
+          "Yes. KARDB offers paid research plans listed on the Pricing page. Clients can contact KARDB to select a plan and begin onboarding. Client KYC, applicable service terms, disclosures and consent formalities must be completed before research services commence. Online checkout and automatic subscription activation are not currently enabled on this website; onboarding and payment are handled through the applicable client process.",
       },
       {
         question: "Does creating an account mean I have purchased a subscription?",
@@ -99,14 +99,19 @@ const faqSections = [
           "No. Creating an account and obtaining access to any research subscription are separate matters. An account does not automatically create a paid subscription or provide entitlement to paid research material.",
       },
       {
-        question: "Will KARDB offer free and paid research plans in the future?",
+        question: "What research plans does KARDB offer?",
         answer:
-          "KARDB is evaluating future access options. Any plans, features, fees, eligibility conditions and subscription terms will be communicated separately if and when such services are introduced.",
+          "KARDB publishes its available research plans and applicable fees on the Pricing page. The scope, duration, deliverables and terms of each plan should be reviewed before onboarding.",
       },
       {
         question: "Can I purchase an individual research report?",
         answer:
-          "Individual report purchases are not currently available. Any future report-level access arrangements will be announced with their applicable terms and disclosures.",
+          "Individual company research is available as a separate offering where listed on the Pricing page. Contact KARDB to discuss the research scope, applicable fee and onboarding requirements.",
+      },
+      {
+        question: "What is the client onboarding process?",
+        answer:
+          "Interested clients can contact KARDB to discuss the relevant research plan. Client KYC is completed through the applicable KFintech KRA process. Onboarding also includes the Research Services Agreement, fee terms, disclosures and required client consent. Research services commence after the applicable onboarding formalities are completed.",
       },
       {
         question: "Where can I view sample material?",
@@ -132,7 +137,7 @@ const faqSections = [
       {
         question: "Can KARDB execute trades on behalf of users?",
         answer:
-          "KARDB is being developed as a research platform. This website does not currently offer trade execution services. Research access should not be confused with brokerage or portfolio management services.",
+          "KARDB provides equity research and related analytical information. It does not provide brokerage, trade execution or portfolio management services through this website. Investors remain responsible for their own investment and trading decisions."
       },
       {
         question: "Are financial estimates and valuations certain?",
@@ -153,7 +158,7 @@ const faqSections = [
       {
         question: "Does KARDB use artificial intelligence?",
         answer:
-          "KARDB may use AI-assisted tools in parts of its development or research workflow. AI-generated or AI-assisted outputs can contain errors, omissions or misleading interpretations. The actual extent and purpose of AI use, relevant limitations and applicable oversight will be disclosed before any relevant research service is offered.",
+          "KARDB may use AI-assisted tools in parts of its research and technology workflows. AI-generated or AI-assisted outputs can contain errors, omissions or misleading interpretations. Relevant research information, calculations, assumptions and conclusions are subject to appropriate human review and verification; AI assistance does not replace the Research Analyst's responsibility.",
       },
       {
         question: "Does AI replace human research and verification?",
@@ -174,7 +179,7 @@ const faqSections = [
       {
         question: "Where can I find KARDB's regulatory information?",
         answer:
-          "The Regulatory section contains the platform's regulatory-status information and the relevant policy and disclosure sections. Documents and disclosures must be read in the context of KARDB's current development and registration status.",
+          "The Regulatory section contains KARDB's SEBI Research Analyst registration details, BSE enlistment information, investor disclosures, policies, fee-related information and grievance procedures.",
       },
       {
         question: "What is SEBI SCORES?",
@@ -184,7 +189,7 @@ const faqSections = [
       {
         question: "How can I raise a complaint about KARDB?",
         answer:
-          "KARDB's current website status and available contact details should be checked before submitting a complaint. If and when regulated services are introduced, the applicable grievance contact details and complaint-handling procedures will be published in accordance with the requirements applicable at that time.",
+          "Clients may raise service-related complaints through the grievance contact details and procedure published in the Regulatory and Grievance sections of this website. Complaints should include the client name, relevant service or report details, a clear description of the issue and supporting information. KARDB will handle grievances in accordance with the applicable regulatory requirements and its published grievance procedure.",
       },
       {
         question: "What is the Online Dispute Resolution (ODR) mechanism?",
@@ -209,9 +214,8 @@ export default function FAQPage() {
           </h1>
 
           <p className="mt-6 text-lg leading-8 text-slate-400">
-            Clear answers about KARDB, its proposed research framework,
-            sample material, future access options, investment risks
-            and regulatory information.
+             Clear answers about KARDB, its research services, available plans,
+            client onboarding, investment risks and regulatory information.
           </p>
         </div>
 
@@ -269,9 +273,8 @@ export default function FAQPage() {
           </h2>
 
           <p className="mt-3 text-sm leading-7 text-slate-400">
-            Learn about the proposed research framework, review
-            illustrative sample material or read the platform's
-            regulatory-status information.
+             Explore KARDB research services, review sample material,
+            understand the onboarding process and read regulatory disclosures.
           </p>
 
           <div className="mt-6 flex flex-wrap gap-5 text-sm font-bold">
@@ -298,11 +301,7 @@ export default function FAQPage() {
           </div>
         </div>
 
-        <p className="mt-8 text-xs leading-6 text-slate-500">
-          Platform status stated as of 21 November 2026. Website
-          information is subject to revision as KARDB's development
-          and regulatory status evolve.
-        </p>
+        <p className="mt-8 text-xs leading-6 text-slate-500">KARDB Equity Research is registered with the Securities and Exchange Board of India (SEBI) as a Research Analyst (SEBI Registration No. INH000033293) and enlisted with BSE Limited (BSE Enlistment No. 7839). Both registration and enlistment are effective from 17 December 2026.</p>
       </section>
     </PageShell>
   );

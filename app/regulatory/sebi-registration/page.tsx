@@ -1,197 +1,131 @@
-
 import type { Metadata } from "next";
 import ContentPage, { InfoBlock } from "@/components/ContentPage";
 
 export const metadata: Metadata = {
-  title: "SEBI Research Analyst Registration Status",
+  title: "SEBI Research Analyst Registration and BSE Enlistment | KARDB",
   description:
-    "KARDB's current SEBI Research Analyst registration status and related regulatory disclosures.",
+    "Registration and enlistment particulars of Deepak Bhandari, Proprietor of KARDB Equity Research.",
   alternates: {
     canonical: "https://kardb.com/regulatory/sebi-registration",
   },
   openGraph: {
-    title: "SEBI Registration Status | KARDB",
+    title: "SEBI Registration and BSE Enlistment | KARDB",
     description:
-      "Read KARDB's current Research Analyst registration status and related disclosures.",
+      "SEBI Research Analyst Registration No. INH000033293 and BSE Enlistment No. 7839.",
     url: "https://kardb.com/regulatory/sebi-registration",
     siteName: "KARDB",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "SEBI Registration Status | KARDB",
+    title: "SEBI Registration and BSE Enlistment | KARDB",
     description:
-      "KARDB's current SEBI Research Analyst registration status.",
+      "Official registration and enlistment particulars of KARDB Equity Research.",
   },
 };
+
+const details = [
+  ["Registered name", "DEEPAK BHANDARI, Proprietor of KARDB Equity Research"],
+  ["Registration category", "Research Analyst"],
+  ["SEBI Registration No.", "INH000033293"],
+  ["SEBI Certificate No.", "2527"],
+  ["SEBI registration effective date", "17 December 2026"],
+  ["BSE Enlistment No.", "7839"],
+  ["BSE enlistment effective date", "17 December 2026"],
+  ["BSE enlistment letter date", "21 December 2026"],
+  [
+    "Registered address",
+    "105, Third Floor, A Block, Lok Vihar, Pitampura, Delhi – 110034",
+  ],
+  ["Contact number", "+91 7290983117"],
+];
 
 export default function Page() {
   return (
     <ContentPage
       eyebrow="REGULATORY DISCLOSURE"
-      title="SEBI Registration Status"
-      intro="KARDB has not been granted SEBI registration as a Research Analyst as of 21 November 2026. The platform is under development."
+      title="SEBI Registration and BSE Enlistment"
+      intro="KARDB Equity Research, a proprietorship of Deepak Bhandari, is registered with the Securities and Exchange Board of India (SEBI) as a Research Analyst and enlisted with BSE Limited. The registration and enlistment particulars are provided below."
     >
-      <InfoBlock title="Current registration status">
-        <div className="rounded-xl border border-amber-500/30 bg-amber-500/5 p-5">
-          <p className="text-xs font-bold tracking-[0.18em] text-amber-400">
-            CURRENT STATUS
+      <InfoBlock title="Registration status">
+        <div className="rounded-xl border border-emerald-500/30 bg-emerald-500/5 p-5">
+          <p className="text-xs font-bold tracking-[0.18em] text-emerald-400">
+            REGISTRATION STATUS
           </p>
-
           <h2 className="mt-2 text-xl font-bold text-white">
-            Not registered as a SEBI Research Analyst
+            SEBI-registered Research Analyst
           </h2>
-
           <p className="mt-3 text-sm leading-7 text-slate-300">
-            As of 21 November 2026, KARDB has not been granted
-            registration by the Securities and Exchange Board of
-            India (SEBI) as a Research Analyst.
+            SEBI registration and BSE enlistment are effective from
+            17 December 2026, subject to applicable laws, regulations,
+            circulars, directions and regulatory conditions.
           </p>
         </div>
-
-        <p className="mt-5">
-          KARDB is developing its equity research platform and
-          proposed research framework. The website's availability,
-          research methodology descriptions or sample material
-          must not be interpreted as evidence of SEBI registration.
-        </p>
-
-        <p className="mt-4">
-          KARDB is not currently offering paid research subscriptions
-          or regulated Research Analyst services.
-        </p>
       </InfoBlock>
 
-      <InfoBlock title="Registration information">
-        <div className="grid gap-4 md:grid-cols-2">
-          <div>
-            <p className="text-sm text-slate-400">
-              Registration status
-            </p>
-            <p className="mt-1 font-semibold text-white">
-              Not granted as of 21 November 2026
-            </p>
-          </div>
-
-          <div>
-            <p className="text-sm text-slate-400">
-              SEBI registration number
-            </p>
-            <p className="mt-1 font-semibold text-white">
-              Not applicable — registration not granted
-            </p>
-          </div>
-
-          <div>
-            <p className="text-sm text-slate-400">
-              Registration category
-            </p>
-            <p className="mt-1 font-semibold text-white">
-              Research Analyst registration not granted
-            </p>
-          </div>
-
-          <div>
-            <p className="text-sm text-slate-400">
-              Registration certificate
-            </p>
-            <p className="mt-1 font-semibold text-white">
-              Not issued to KARDB as of the stated date
-            </p>
-          </div>
-
-          <div>
-            <p className="text-sm text-slate-400">
-              Registered legal entity name
-            </p>
-            <p className="mt-1 font-semibold text-white">
-              No SEBI-registered entity is being represented
-            </p>
-          </div>
-
-          <div>
-            <p className="text-sm text-slate-400">
-              Registered office address
-            </p>
-            <p className="mt-1 font-semibold text-white">
-              No SEBI-registered office is being represented
-            </p>
-          </div>
-        </div>
+      <InfoBlock title="Official registration and enlistment particulars">
+        <dl className="grid gap-5 sm:grid-cols-2">
+          {details.map(([label, value]) => (
+            <div key={label}>
+              <dt className="text-sm text-slate-400">{label}</dt>
+              <dd className="mt-1 font-semibold leading-6 text-white">
+                {value}
+              </dd>
+            </div>
+          ))}
+        </dl>
       </InfoBlock>
 
-      <InfoBlock title="Compliance and contact information">
+      <InfoBlock title="Regulatory clarification">
         <p>
-          KARDB is not presenting any person as its SEBI-registered
-          Research Analyst compliance officer or registered-entity
-          grievance officer on this page.
+          SEBI registration, BSE enlistment and NISM certification do not
+          guarantee the performance of the Research Analyst or provide any
+          assurance of returns to investors.
         </p>
-
         <p className="mt-4">
-          No regulatory contact details, registration particulars
-          or official capacities should be inferred from the KARDB
-          brand name or from the existence of this website.
+          Investments in securities markets are subject to market risks.
+          Clients should read all related documents carefully before making
+          an investment decision.
         </p>
-
         <p className="mt-4">
-          Any applicable entity details, designated contacts and
-          regulatory disclosures will be published only after the
-          relevant information and regulatory position have been
-          formally verified.
+          Registration and enlistment are subject to continuing compliance
+          with applicable laws, regulations, exchange bye-laws, circulars,
+          directions and other regulatory requirements. They do not
+          eliminate investment risk or assure any investment outcome.
         </p>
       </InfoBlock>
 
-      <InfoBlock title="Services currently available">
+      <InfoBlock title="Proprietor, compliance and grievance contact">
         <p>
-          KARDB is not currently offering paid research subscriptions
-          or regulated Research Analyst services. No paid research
-          subscription or payment is being accepted through the
-          Pricing page.
+          <strong>DEEPAK BHANDARI</strong>, Proprietor of KARDB Equity Research
         </p>
-
-        <p className="mt-4">
-          Any sample research material made available on the website
-          is illustrative and should not be treated as a live research
-          subscription or as evidence of registration.
+        <p className="mt-2">
+          <strong>Compliance Officer:</strong> Deepak Bhandari
         </p>
-
-        <p className="mt-4">
-          Future services, if introduced, will be considered only
-          after the applicable regulatory requirements and operational
-          conditions have been addressed.
+        <p className="mt-2">
+          <strong>Grievance Redressal Officer:</strong> Deepak Bhandari
+        </p>
+        <p className="mt-2">
+          105, Third Floor, A Block, Lok Vihar, Pitampura, Delhi – 110034
+        </p>
+        <p className="mt-2">
+          Phone: <a href="tel:+917290983117">+91 7290983117</a>
         </p>
       </InfoBlock>
 
-      <InfoBlock title="Future updates to this page">
+      <InfoBlock title="Investor information and grievance resources">
         <p>
-          If SEBI registration is granted in the future, this page
-          will be reviewed and updated using the details appearing
-          in the official registration records and certificate,
-          as applicable.
+          Investors may refer to the regulatory disclosures and grievance
+          redressal information published on this website.
         </p>
-
         <p className="mt-4">
-          Any future update may include the registered legal name,
-          registration number, registration category, registered
-          address and applicable contact and compliance details.
-          No such future particulars are being claimed at present.
-        </p>
-      </InfoBlock>
-
-      <InfoBlock title="Important clarification">
-        <p>
-          This page states KARDB's registration position as of
-          21 November 2026. It is a status disclosure and does not
-          constitute a SEBI registration certificate, regulatory
-          approval, legal opinion or confirmation of compliance
-          with every requirement applicable to a registered
-          Research Analyst.
-        </p>
-
-        <p className="mt-4">
-          Visitors should independently verify the registration
-          status of any intermediary through official SEBI records
-          before relying on a claim of registration.
+          <a href="/regulatory" className="font-semibold text-cyan-400 underline underline-offset-4">
+            View Regulatory Disclosures
+          </a>
+          <span className="mx-2 text-slate-500">|</span>
+          <a href="/regulatory/grievance" className="font-semibold text-cyan-400 underline underline-offset-4">
+            Grievance Redressal
+          </a>
         </p>
       </InfoBlock>
     </ContentPage>

@@ -4,25 +4,25 @@ import Link from "next/link";
 import PageShell from "@/components/PageShell";
 
 export const metadata: Metadata = {
-  title: "Equity Research Framework | KARDB",
+  title: "Equity Research Services & Framework | KARDB",
   description:
-    "Explore the proposed KARDB equity research framework, covering fundamental analysis, financial ratios, peer comparison, industry analysis and market behaviour.",
+    "Explore KARDB Equity Research services and analytical framework, covering fundamental analysis, financial ratios, peer comparison, industry analysis and market behaviour.",
   alternates: {
     canonical: "https://kardb.com/research",
   },
   openGraph: {
-    title: "Equity Research Framework | KARDB",
+    title: "Equity Research Services & Framework | KARDB",
     description:
-      "Discover KARDB's proposed structured approach to company and financial analysis.",
+      "Discover KARDB's structured approach to company and financial analysis.",
     url: "https://kardb.com/research",
     siteName: "KARDB",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "Equity Research Framework | KARDB",
+    title: "Equity Research Services & Framework | KARDB",
     description:
-      "Explore the proposed KARDB equity research framework.",
+      "Explore KARDB Equity Research services and its structured analytical framework.",
   },
 };
 
@@ -112,7 +112,7 @@ export default function ResearchPage() {
             </h1>
 
             <p className="mt-7 max-w-3xl text-base leading-8 text-slate-300 md:text-lg">
-              A proposed framework for examining listed companies through
+              A structured approach to researching listed companies through
               business fundamentals, financial information, ratios,
               comparative analysis, industry context and market behaviour.
             </p>
@@ -157,7 +157,7 @@ export default function ResearchPage() {
               </h2>
 
               <p className="mt-5 text-sm leading-7 text-slate-400 md:text-base">
-                The proposed KARDB framework is organised into six
+                KARDB's research framework is organised into six
                 analytical areas. The relevance and depth of each area
                 depend on the company, available information and research
                 objective.
@@ -200,7 +200,7 @@ export default function ResearchPage() {
               </h2>
 
               <p className="mt-5 text-sm leading-7 text-slate-400 md:text-base">
-                The proposed workflow follows five stages to organise
+                The research workflow follows five stages to organise
                 information, examine business performance and communicate
                 analytical findings.
               </p>
@@ -308,7 +308,7 @@ export default function ResearchPage() {
               </p>
 
               <p>
-                The description of a proposed research framework does not
+                This overview of KARDB's research approach does not
                 itself constitute a research recommendation or investment
                 advice.
               </p>
@@ -323,31 +323,41 @@ export default function ResearchPage() {
           </div>
         </section>
 
-        {/* Development and registration status */}
+        {/* Registration and client services */}
         <section className="border-t border-slate-800 bg-slate-900/60">
           <div className="mx-auto max-w-6xl px-6 py-12 md:py-16">
-            <div className="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-7 md:p-9">
-              <p className="text-xs font-bold tracking-[0.2em] text-amber-400">
-                PLATFORM DEVELOPMENT STATUS
+            <div className="rounded-2xl border border-cyan-400/30 bg-cyan-400/5 p-7 md:p-9">
+              <p className="text-xs font-bold tracking-[0.2em] text-cyan-400">
+                REGISTRATION &amp; RESEARCH SERVICES
               </p>
 
               <h2 className="mt-4 text-2xl font-bold text-white">
-                KARDB is under development.
+                Independent equity research, built on a structured process.
               </h2>
 
               <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
-                KARDB has not been granted SEBI registration as a Research
-                Analyst as of 21 November 2026. The platform is under
-                development. KARDB is not currently offering paid research
-                subscriptions or regulated Research Analyst services.
+                KARDB Equity Research is registered with the Securities and Exchange Board of India (SEBI) as a Research Analyst (SEBI Registration No. INH000033293) and enlisted with BSE Limited (BSE Enlistment No. 7839). Both registration and enlistment are effective from 17 December 2026.
               </p>
 
-              <Link
-                href="/regulatory/sebi-registration"
-                className="mt-6 inline-block text-sm font-bold text-cyan-400 underline underline-offset-4 hover:text-cyan-300"
-              >
-                View registration status
-              </Link>
+              <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
+                Research services are provided subject to applicable client KYC, service terms, disclosures and client consent requirements. Subscription offerings include KARDB Market Brief and Economic Intelligence, along with the research services described in the applicable plan.
+              </p>
+
+              <div className="mt-6 flex flex-wrap gap-5">
+                <Link
+                  href="/pricing"
+                  className="inline-block text-sm font-bold text-cyan-400 underline underline-offset-4 hover:text-cyan-300"
+                >
+                  View research plans and pricing
+                </Link>
+
+                <Link
+                  href="/regulatory/sebi-registration"
+                  className="inline-block text-sm font-bold text-cyan-400 underline underline-offset-4 hover:text-cyan-300"
+                >
+                  View registration status
+                </Link>
+              </div>
             </div>
           </div>
         </section>

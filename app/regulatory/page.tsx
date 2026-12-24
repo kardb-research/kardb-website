@@ -6,7 +6,7 @@ import PageShell from "@/components/PageShell";
 export const metadata: Metadata = {
   title: "Regulatory Information | KARDB",
   description:
-    "Review KARDB's regulatory status, investor information, proposed disclosures, grievance information and official SEBI regulatory references.",
+    "Review KARDB Equity Research registration details, investor information, disclosures, grievance information and official SEBI regulatory references.",
   alternates: {
     canonical: "https://kardb.com/regulatory",
   },
@@ -30,63 +30,70 @@ const disclosureGroups = [
   {
     title: "Registration and Investor Information",
     description:
-      "Information about the platform's status and investor-facing reference material.",
+      "Registration details and investor-facing reference information.",
     items: [
       {
         name: "SEBI Registration Status",
         href: "/regulatory/sebi-registration",
         description:
           "Current registration status and information relating to KARDB's regulatory position.",
-        status: "Status information",
+        status: "Information",
       },
       {
         name: "Investor Charter",
         href: "/regulatory/investor-charter",
         description:
           "Investor-facing information and the applicable Research Analyst Investor Charter reference.",
-        status: "Reference document",
+        status: "Information",
       },
       {
         name: "Investor Complaints",
         href: "/regulatory/complaints",
         description:
           "Information about complaint reporting and the applicable disclosure framework.",
-        status: "Disclosure information",
+        status: "Information",
       },
     ],
   },
   {
     title: "Service Terms and Investor Protection",
     description:
-      "Information concerning service terms, fees and grievance mechanisms.",
+      "Service terms, fees and investor grievance mechanisms.",
     items: [
       {
         name: "Grievance Redressal",
         href: "/regulatory/grievance",
         description:
           "Complaint-handling information and relevant securities-market grievance channels.",
-        status: "Process information",
+        status: "Information",
       },
       {
         name: "Terms and Conditions",
         href: "/regulatory/terms",
         description:
-          "Information about the proposed terms governing future platform and research services.",
-        status: "Under development",
+          "Terms and conditions relating to KARDB research services and client engagement.",
+        status: "Information",
+      },
+      {
+        name: "Privacy Policy",
+        href: "/regulatory/privacy-policy",
+        description:
+          "Information about personal data collected through the website, account access and client onboarding, and how that information is handled.",
+        status: "Information",
       },
       {
         name: "Most Important Terms and Conditions",
         href: "/regulatory/mitc",
         description:
           "Reference information concerning the important terms applicable to Research Analyst services.",
-        status: "Under development",
+        status: "Information",
       },
       {
         name: "Fee Structure",
         href: "/regulatory/fees",
         description:
-          "Information about the fee framework and future service pricing disclosures.",
-        status: "Future disclosure",
+          "Published information about the research service fee framework.",
+        status: "Information",
       },
     ],
   },
@@ -99,22 +106,22 @@ const disclosureGroups = [
         name: "Conflict of Interest",
         href: "/regulatory/conflict",
         description:
-          "Proposed information covering research independence and conflict-related disclosures.",
-        status: "Under development",
+          "Information about research independence and conflict-of-interest disclosures.",
+        status: "Information",
       },
       {
         name: "AI Disclosure",
         href: "/regulatory/ai-disclosure",
         description:
           "Information about AI-assisted workflows, their limitations and applicable oversight.",
-        status: "Under development",
+        status: "Information",
       },
       {
         name: "Compliance Audit",
         href: "/regulatory/audit",
         description:
-          "Information concerning the applicable audit framework and future audit disclosures.",
-        status: "Applicability to be assessed",
+          "Information about compliance audit requirements and related disclosures; this page does not certify that an audit has been completed.",
+        status: "Information",
       },
       {
         name: "Disclaimers",
@@ -154,7 +161,7 @@ const officialReferences = [
     href: "https://investor.sebi.gov.in/securities-resolvedispute.html",
   },
   {
-    title: "SMART ODR — Online Dispute Resolution",
+    title: "SMART ODR â€” Online Dispute Resolution",
     detail: "Securities-market online dispute resolution information.",
     href: "https://smartodr.in/",
   },
@@ -178,36 +185,32 @@ export default function RegulatoryPage() {
           </h1>
 
           <p className="mt-6 text-lg leading-8 text-slate-400">
-            This section provides access to KARDB's regulatory-status
-            information, investor-related references and proposed
-            disclosure framework. The applicability of individual
-            requirements depends on the platform's actual activities
-            and regulatory status.
+            This section provides access to KARDB Equity Research registration
+            details, investor-related information, service disclosures and
+            grievance channels. The specific applicability of regulatory
+            requirements depends on the services provided and the relevant
+            regulatory provisions.
           </p>
         </div>
 
         {/* REGULATORY STATUS */}
         <div className="mt-12 rounded-2xl border border-amber-500/30 bg-amber-500/5 p-7">
           <p className="text-xs font-bold tracking-[0.2em] text-amber-400">
-            CURRENT REGULATORY STATUS
+            REGISTRATION & ENLISTMENT
           </p>
 
           <h2 className="mt-3 text-2xl font-bold text-white">
-            KARDB is under development.
+            KARDB Equity Research — Registration Details
           </h2>
 
-          <p className="mt-4 text-sm leading-7 text-slate-300">
-            KARDB has not been granted SEBI registration as a
-            Research Analyst as of 21 November 2026. The platform
-            is under development. KARDB is not currently offering
-            paid research subscriptions or regulated Research
-            Analyst services.
-          </p>
+          <p className="mt-4 text-sm leading-7 text-slate-300">KARDB Equity Research is registered with the Securities and Exchange Board of India (SEBI) as a Research Analyst (SEBI Registration No. INH000033293) and enlisted with BSE Limited (BSE Enlistment No. 7839). Both registration and enlistment are effective from 17 December 2026.</p>
 
           <p className="mt-3 text-sm leading-7 text-slate-400">
-            The information on this website must not be interpreted
-            as confirmation of SEBI registration, regulatory approval
-            or completion of applicable compliance requirements.
+            SEBI registration and BSE enlistment identify KARDB's regulatory
+            registration status. They do not imply guaranteed returns,
+            SEBI endorsement of any research view, or elimination of
+            investment risk. Client services remain subject to applicable
+            onboarding, documentation, disclosures and consent requirements.
           </p>
 
           <Link
@@ -248,12 +251,19 @@ export default function RegulatoryPage() {
                         {item.name}
                       </h3>
 
-                      <span
+                      <svg
                         aria-hidden="true"
-                        className="shrink-0 text-lg text-cyan-400"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.8"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        className="h-4 w-4 shrink-0 text-cyan-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                       >
-                        →
-                      </span>
+                        <path d="M7 17 17 7" />
+                        <path d="M7 7h10v10" />
+                      </svg>
                     </div>
 
                     <p className="mt-3 flex-1 text-sm leading-6 text-slate-400">
@@ -315,22 +325,17 @@ export default function RegulatoryPage() {
           </h2>
 
           <p className="mt-3 text-sm leading-7 text-slate-400">
-            The pages linked above provide platform information,
-            regulatory references and disclosures under development.
-            Their presence does not establish that KARDB is a
-            registered Research Analyst or that every document
-            currently constitutes an operative regulatory disclosure.
-            Registration-specific details and applicable operational
-            disclosures must be published only after the relevant
-            facts and requirements have been verified.
+            The pages linked above provide KARDB's regulatory
+            information and disclosures. Registration particulars
+            are published on the SEBI Registration and BSE Enlistment
+            page. The presence of a regulatory framework page does
+            not by itself mean that every document is an executed
+            client agreement or that every operational requirement
+            has been completed.
           </p>
         </div>
 
-        <p className="mt-8 text-xs leading-6 text-slate-500">
-          Regulatory status stated as of 21 November 2026.
-          Information should be reviewed and updated when KARDB's
-          activities, regulatory status or applicable requirements change.
-        </p>
+        <p className="mt-8 text-xs leading-6 text-slate-500">KARDB Equity Research is registered with the Securities and Exchange Board of India (SEBI) as a Research Analyst (SEBI Registration No. INH000033293) and enlisted with BSE Limited (BSE Enlistment No. 7839). Both registration and enlistment are effective from 17 December 2026.</p>
       </section>
     </PageShell>
   );

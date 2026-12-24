@@ -1,18 +1,17 @@
-
 import type { Metadata } from "next";
 import ContentPage, { InfoBlock } from "@/components/ContentPage";
 
 export const metadata: Metadata = {
   title: "Investor Complaints | KARDB",
   description:
-    "KARDB's investor complaint disclosure status and preparatory reporting framework based on Annexure E of the SEBI Research Analysts Master Circular dated 6 February 2026.",
+    "Monthly investor complaint disclosure and grievance reporting information for KARDB Equity Research.",
   alternates: {
     canonical: "https://kardb.com/regulatory/complaints",
   },
   openGraph: {
     title: "Investor Complaints | KARDB",
     description:
-      "View KARDB's current complaint disclosure status and the prescribed SEBI reporting framework.",
+      "Monthly complaint disclosure and grievance redressal information for KARDB Equity Research.",
     url: "https://kardb.com/regulatory/complaints",
     siteName: "KARDB",
     type: "website",
@@ -21,82 +20,65 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Investor Complaints | KARDB",
     description:
-      "KARDB's complaint disclosure status and regulatory reporting framework.",
+      "Monthly investor complaint disclosure for KARDB Equity Research.",
   },
 };
 
-const tableClass =
-  "w-full min-w-[900px] text-left text-sm";
-
-const headClass =
-  "border-b border-slate-700 text-slate-300";
-
-const cellClass =
-  "border-b border-slate-800 px-3 py-3 align-top";
-
-const naClass =
-  "px-3 py-3 text-slate-400";
+const tableClass = "w-full min-w-[900px] text-left text-sm";
+const headClass = "border-b border-slate-700 text-slate-300";
+const cellClass = "border-b border-slate-800 px-3 py-3 align-top";
 
 export default function Page() {
   return (
     <ContentPage
       eyebrow="INVESTOR PROTECTION"
       title="Investor Complaints"
-      intro="This page explains KARDB's current complaint disclosure status and the complaint reporting framework prescribed for registered Research Analysts under SEBI's applicable regulatory requirements."
+      intro="KARDB Equity Research publishes investor complaint information in accordance with the SEBI Research Analyst framework. Monthly complaint data is compiled from the complaint register and relevant records, including complaints received directly, through SEBI SCORES and from other sources."
     >
-      <InfoBlock title="Current status — KARDB">
-        <div className="rounded-xl border border-amber-500/40 bg-amber-500/5 p-5">
-          <p className="font-semibold text-amber-400">
-            Complaint statistics are not currently applicable.
+      <InfoBlock title="KARDB registration details and current reporting period">
+        <div className="rounded-xl border border-slate-700 p-5">
+          <p className="font-semibold text-cyan-400">
+            SEBI-registered Research Analyst
           </p>
-          <p className="mt-3">
-            As of 21 November 2026, KARDB has not been granted
-            SEBI registration as a Research Analyst. The platform
-            is under development and is not currently offering paid
-            research subscriptions or regulated Research Analyst
-            services.
+          <p className="mt-2">SEBI Registration No.: INH000033293</p>
+          <p>BSE Enlistment No.: 7839</p>
+          <p>Effective date: 17 December 2026</p>
+          <p className="mt-4 font-semibold">
+            Current reporting period: December 2026
           </p>
-          <p className="mt-3">
-            Accordingly, this page does not report any registered
-            Research Analyst complaint statistics. No zero-complaint
-            figures or nil complaint performance are being claimed.
+          <p className="mt-2">
+            The December 2026 reporting month is in progress. The month-end
+            complaint position will be reconciled against KARDB's complaint
+            register and published by 7 January 2027, in accordance with
+            the applicable monthly disclosure timeline.
           </p>
-          <p className="mt-3">
-            The reporting tables below are provided as a
-            preparatory reference and will be populated only when
-            applicable, using verified complaint records.
+          <p className="mt-3 text-sm text-slate-400">
+            No nil or zero-complaint figure is stated before the reporting
+            month has closed and the records have been verified.
           </p>
         </div>
       </InfoBlock>
 
       <InfoBlock title="1. Monthly investor complaint data">
         <p className="mb-4">
-          Prescribed reporting format — Annexure E of the SEBI
-          Research Analysts Master Circular dated 6 February 2026.
+          Prescribed disclosure format — Annexure E of the SEBI Master
+          Circular for Research Analysts dated 6 February 2026.
         </p>
-
         <p className="mb-3 font-semibold">
-          Data for the month ending: Not applicable at present
+          Data for the month ending: 31 December 2026
         </p>
-
         <div className="overflow-x-auto">
           <table className={tableClass}>
             <thead className={headClass}>
               <tr>
                 <th className="px-3 py-3">Sr. No.</th>
                 <th className="px-3 py-3">Received from</th>
-                <th className="px-3 py-3">
-                  Pending at end of last month
-                </th>
+                <th className="px-3 py-3">Pending at end of last month</th>
                 <th className="px-3 py-3">Received</th>
                 <th className="px-3 py-3">Resolved*</th>
                 <th className="px-3 py-3">Total pending#</th>
-                <th className="px-3 py-3">
-                  Pending complaints over 3 months
-                </th>
-                <th className="px-3 py-3">
-                  Average resolution time (days)
-                </th>
+                <th className="px-3 py-3">Pending over 3 months</th>
+                <th className="px-3 py-3">Average resolution time (days)^</th>
               </tr>
             </thead>
             <tbody>
@@ -113,225 +95,112 @@ export default function Page() {
                   <td className={cellClass}>
                     <strong>{source}</strong>
                   </td>
-                  {Array.from({ length: 6 }).map((_, i) => (
-                    <td key={i} className={naClass}>
-                      N/A
-                    </td>
-                  ))}
+                  <td className={cellClass} colSpan={6}>
+                    {index === 3
+                      ? "Month-end figures to be published after reconciliation"
+                      : "Reporting period in progress — figures not yet finalised"}
+                  </td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
-
         <p className="mt-5">
-          <strong>Impersonation complaints:</strong> Not applicable
-          at present. No registered Research Analyst complaint
-          reporting period is being represented.
+          <strong>
+            Number of complaints received during the month against KARDB due
+            to impersonation by another entity:
+          </strong>{" "}
+          To be confirmed after month-end reconciliation.
         </p>
-
         <div className="mt-4 space-y-2 text-sm text-slate-400">
           <p>
-            * Resolved includes complaints of previous months
-            resolved in the current month.
+            * Resolved includes complaints of previous months resolved in
+            the current month.
           </p>
           <p>
-            # Total pending includes complaints pending as on the
-            last day of the month.
+            # Total pending includes complaints pending as on the last day
+            of the month.
           </p>
           <p>
-            Average resolution time is the sum total of time taken
-            to resolve each complaint, in days, in the current
-            month divided by the total number of complaints
-            resolved in the current month.
+            ^ Average resolution time is the total number of days taken to
+            resolve each complaint during the month divided by the total
+            number of complaints resolved during that month.
           </p>
           <p>
-            The prescribed framework permits adjustment of
-            impersonation-related complaints from total received
-            and resolved figures, subject to the applicable SEBI
-            and RAASB process.
+            Impersonation-related complaints may be adjusted from received
+            and resolved totals only in accordance with the applicable
+            SEBI/RAASB process. Such complaints must be closed after
+            following the prescribed process.
           </p>
         </div>
       </InfoBlock>
 
-      <InfoBlock title="2. Trend of monthly disposal of complaints">
-        <p className="mb-4">
-          The prescribed format tracks complaints carried forward,
-          received, resolved and pending for each month of the
-          financial year.
-        </p>
-
-        <div className="overflow-x-auto">
-          <table className={tableClass}>
-            <thead className={headClass}>
-              <tr>
-                <th className="px-3 py-3">Sr. No.</th>
-                <th className="px-3 py-3">Month</th>
-                <th className="px-3 py-3">
-                  Carried forward from previous month
-                </th>
-                <th className="px-3 py-3">Received</th>
-                <th className="px-3 py-3">Resolved*</th>
-                <th className="px-3 py-3">Pending#</th>
-              </tr>
-            </thead>
-            <tbody>
-              {[
-                "April",
-                "May",
-                "June",
-                "July",
-                "August",
-                "September",
-                "October",
-                "November",
-                "December",
-                "January",
-                "February",
-                "March",
-              ].map((month, index) => (
-                <tr key={month}>
-                  <td className={cellClass}>{index + 1}</td>
-                  <td className={cellClass}>{month}</td>
-                  {Array.from({ length: 4 }).map((_, i) => (
-                    <td key={i} className={naClass}>
-                      N/A
-                    </td>
-                  ))}
-                </tr>
-              ))}
-              <tr>
-                <td className={cellClass}>—</td>
-                <td className={cellClass}>
-                  <strong>Grand Total</strong>
-                </td>
-                {Array.from({ length: 4 }).map((_, i) => (
-                  <td key={i} className={naClass}>
-                    N/A
-                  </td>
-                ))}
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div className="mt-4 space-y-2 text-sm text-slate-400">
-          <p>
-            * Resolved includes complaints of previous months
-            resolved in the current month.
-          </p>
-          <p>
-            # Pending includes complaints pending as on the last
-            day of the month.
-          </p>
-          <p>
-            Monthly trend figures will be published only for
-            applicable reporting periods after operations begin.
-          </p>
-        </div>
-      </InfoBlock>
-
-      <InfoBlock title="3. Trend of annual disposal of complaints">
-        <p className="mb-4">
-          The annual trend format tracks complaints carried forward
-          from the previous financial year, received, resolved
-          and pending.
-        </p>
-
-        <div className="overflow-x-auto">
-          <table className={tableClass}>
-            <thead className={headClass}>
-              <tr>
-                <th className="px-3 py-3">Sr. No.</th>
-                <th className="px-3 py-3">Financial year</th>
-                <th className="px-3 py-3">
-                  Carried forward from previous year
-                </th>
-                <th className="px-3 py-3">Received</th>
-                <th className="px-3 py-3">Resolved*</th>
-                <th className="px-3 py-3">Pending#</th>
-              </tr>
-            </thead>
-            <tbody>
-              {[
-                "2021-22",
-                "2022-23",
-                "2023-24",
-                "2024-25",
-                "2025-26",
-                "2026-27",
-              ].map((year, index) => (
-                <tr key={year}>
-                  <td className={cellClass}>{index + 1}</td>
-                  <td className={cellClass}>{year}</td>
-                  {Array.from({ length: 4 }).map((_, i) => (
-                    <td key={i} className={naClass}>
-                      N/A
-                    </td>
-                  ))}
-                </tr>
-              ))}
-              <tr>
-                <td className={cellClass}>—</td>
-                <td className={cellClass}>
-                  <strong>Grand Total</strong>
-                </td>
-                {Array.from({ length: 4 }).map((_, i) => (
-                  <td key={i} className={naClass}>
-                    N/A
-                  </td>
-                ))}
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div className="mt-4 space-y-2 text-sm text-slate-400">
-          <p>
-            * Resolved includes complaints of previous years
-            resolved in the current year.
-          </p>
-          <p>
-            # Pending includes complaints pending as on the last
-            day of the year.
-          </p>
-          <p>
-            Historical periods before KARDB's applicable
-            registration and operations will not be represented
-            as KARDB complaint performance.
-          </p>
-        </div>
-      </InfoBlock>
-
-      <InfoBlock title="4. Disclosure frequency and reporting process">
+      <InfoBlock title="2. Monthly publication timeline">
         <p>
-          Under paragraph 7.3 of the SEBI Research Analysts Master
-          Circular dated 6 February 2026, registered Research
-          Analysts are required to disclose complaint data on
-          their websites and mobile applications, if any, latest
-          by the 7th day of the succeeding month, in the format
-          prescribed in Annexure E.
-        </p>
-        <p className="mt-4">
-          Once applicable, KARDB's reporting process will use
-          verified complaint records, source-wise classification,
-          opening and closing balances, resolution dates and
-          the prescribed monthly and annual summaries.
-        </p>
-        <p className="mt-4">
-          No reporting timeline or operational compliance is
-          being claimed for KARDB at its current pre-registration
-          stage.
-        </p>
-      </InfoBlock>
-
-      <InfoBlock title="5. Official regulatory reference">
-        <p>
-          The reporting framework on this page is based on
-          paragraph 7.3 and Annexure E of the SEBI Master Circular
-          for Research Analysts dated 6 February 2026.
+          Under paragraph 7.3 of the SEBI Master Circular for Research
+          Analysts dated 6 February 2026, Research Analysts are required
+          to disclose on their websites and mobile applications, if any,
+          the data on complaints received against them or issues dealt
+          with by them and their redressal, latest by the 7th day of the
+          succeeding month, in the format prescribed in Annexure E.
         </p>
         <p className="mt-3">
+          Accordingly, the December 2026 complaint disclosure is due by
+          7 January 2027. Subsequent monthly disclosures will be updated
+          by the 7th day of the following month.
+        </p>
+        <p className="mt-3">
+          The disclosure is required for each applicable month, including
+          a month in which no complaints are received. Where the verified
+          count is nil, the published table will show zero rather than
+          N/A or an unverified blank.
+        </p>
+      </InfoBlock>
+
+      <InfoBlock title="3. Complaint registration and escalation">
+        <p>
+          Investors may submit a grievance directly to KARDB through the
+          contact details and process published on the Grievance Redressal
+          page. Complaints received through SEBI SCORES and other sources
+          are also included in the applicable monthly reporting records.
+        </p>
+        <p className="mt-3">
+          <a
+            href="/regulatory/grievance"
+            className="font-semibold text-cyan-400 underline underline-offset-4"
+          >
+            View KARDB Grievance Redressal Process
+          </a>
+        </p>
+        <p className="mt-4">
+          <a
+            href="https://scores.sebi.gov.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-cyan-400 underline underline-offset-4"
+          >
+            Open SEBI SCORES 2.0
+          </a>
+          <span className="mx-2 text-slate-500">|</span>
+          <a
+            href="https://smartodr.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-cyan-400 underline underline-offset-4"
+          >
+            Open SMART ODR
+          </a>
+        </p>
+      </InfoBlock>
+
+      <InfoBlock title="4. Official regulatory reference">
+        <p>
+          The monthly disclosure requirement is set out in paragraph 7.3
+          and the prescribed complaint-data format is provided in
+          Annexure E of the SEBI Master Circular for Research Analysts
+          dated 6 February 2026.
+        </p>
+        <p className="mt-4">
           <a
             href="https://www.sebi.gov.in/legal/master-circulars/feb-2026/master-circular-for-research-analysts_99571.html"
             target="_blank"
@@ -341,12 +210,12 @@ export default function Page() {
             View SEBI Research Analysts Master Circular
           </a>
         </p>
-        <p className="mt-4 text-sm">
-          This page is a preparatory disclosure framework. It
-          does not represent SEBI registration, regulatory
-          approval, actual complaint statistics, or confirmation
-          that KARDB has implemented every applicable regulatory
-          requirement.
+        <p className="mt-4 text-sm text-slate-400">
+          Complaint figures must be taken from KARDB's verified complaint
+          register and supporting records. This page does not state
+          unverified complaint counts or represent historical complaint
+          performance before KARDB's registration became effective.
+          Applicable laws, regulations, circulars and directions prevail.
         </p>
       </InfoBlock>
     </ContentPage>

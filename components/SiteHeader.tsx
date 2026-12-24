@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
 
@@ -113,12 +112,23 @@ export default async function SiteHeader() {
               </form>
             </>
           ) : user ? (
-            <Link
-              href="/account/subscription"
-              className="rounded-lg bg-cyan-400 px-4 py-2 text-sm font-bold text-slate-950"
-            >
-              Renew Subscription
-            </Link>
+            <>
+              <Link
+                href="/account/subscription"
+                className="rounded-lg bg-cyan-400 px-4 py-2 text-sm font-bold text-slate-950"
+              >
+                Renew Subscription
+              </Link>
+
+              <form action="/account/logout" method="POST">
+                <button
+                  type="submit"
+                  className="rounded-lg border border-red-500/50 px-4 py-2 text-sm font-semibold text-red-400 transition hover:bg-red-500/10"
+                >
+                  Logout
+                </button>
+              </form>
+            </>
           ) : (
             <>
               <Link
@@ -183,13 +193,31 @@ export default async function SiteHeader() {
             </Link>
           )}
 
-          {!user && (
-            <Link
-              href="/account/login"
-              className="text-sm text-cyan-400"
-            >
-              Login
-            </Link>
+          {user ? (
+            <form action="/account/logout" method="POST">
+              <button
+                type="submit"
+                className="whitespace-nowrap text-sm font-semibold text-red-400"
+              >
+                Logout
+              </button>
+            </form>
+          ) : (
+            <>
+              <Link
+                href="/account/login"
+                className="text-sm text-cyan-400"
+              >
+                Login
+              </Link>
+
+              <Link
+                href="/account/register"
+                className="text-sm font-semibold text-cyan-400"
+              >
+                Get Started
+              </Link>
+            </>
           )}
         </nav>
       </div>

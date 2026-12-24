@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -19,12 +18,12 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://kardb.com"),
 
   title: {
-    default: "KARDB | Equity Research & Financial Analysis",
+    default: "KARDB | Independent Equity Research",
     template: "%s | KARDB",
   },
 
   description:
-    "KARDB is developing a financial research platform focused on fundamental analysis, financial statements, company valuation, ratio analysis, peer comparison, industry research and market behaviour.",
+    "KARDB Equity Research provides structured analysis of listed companies, business fundamentals, financial performance, valuation, industry context and market behaviour.",
 
   applicationName: "KARDB",
 
@@ -33,12 +32,24 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "KARDB | Equity Research & Financial Analysis",
+    title: "KARDB | Independent Equity Research",
     description:
-      "Explore business fundamentals, financial statements, valuation concepts and structured equity research with KARDB.",
+      "Explore structured equity research covering business fundamentals, financial performance, valuation, industry context and market behaviour.",
     url: "https://kardb.com",
     siteName: "KARDB",
     type: "website",
+  },
+
+  twitter: {
+    card: "summary",
+    title: "KARDB | Independent Equity Research",
+    description:
+      "Structured research on listed companies, financial performance, valuation and market behaviour.",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
   },
 };
 
@@ -47,10 +58,10 @@ export default function RootLayout({
 }: LayoutProps<"/">) {
   return (
     <html
-  lang="en"
-  data-scroll-behavior="smooth"
-  className={`${geistSans.variable} ${geistMono.variable} h-full`}
->
+      lang="en"
+      data-scroll-behavior="smooth"
+      className={`${geistSans.variable} ${geistMono.variable} h-full`}
+    >
       <body className="flex min-h-full flex-col antialiased">
         {children}
       </body>
