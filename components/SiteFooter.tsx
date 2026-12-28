@@ -128,20 +128,22 @@ export default function SiteFooter() {
               Grievance Redressal
             </Link>
             <Link
-              className="block hover:text-cyan-400"
-              href="/regulatory/terms"
-            >
-              Terms & Conditions
-            </Link>
-            <Link
-              className="block hover:text-cyan-400"
-              href="/regulatory/privacy-policy"
-            >
-              Privacy Policy
-            </Link>
-            <Link className="block hover:text-cyan-400" href="/regulatory/mitc">
-              MITC
-            </Link>
+  className="block hover:text-cyan-400"
+  href="/regulatory/terms"
+>
+  Terms & Conditions
+</Link>
+
+<Link
+  className="block hover:text-cyan-400"
+  href="/regulatory/privacy-policy"
+>
+  Privacy Policy
+</Link>
+
+<Link className="block hover:text-cyan-400" href="/regulatory/mitc">
+  MITC
+</Link>
             <Link
               className="block hover:text-cyan-400"
               href="/regulatory/fees"
@@ -176,35 +178,79 @@ export default function SiteFooter() {
         </nav>
       </div>
 
-      <div className="border-t border-slate-800 px-6 py-5 text-center text-xs leading-6 text-slate-300">
-        <p className="font-semibold text-white">
-          DEEPAK BHANDARI, Proprietor of KARDB Equity Research
-        </p>
-        <p>
-          SEBI Registration No.: INH000033293 | BSE Enlistment No.: 7839
-        </p>
-        <p>
-          105, Third Floor, A Block, Lok Vihar, Pitampura, Delhi – 110034
-        </p>
-        <p>
-          Phone:{" "}
+      <div className="border-t border-slate-800 px-6 py-7 text-center text-xs leading-6 text-slate-300">
+        <div className="mx-auto max-w-5xl space-y-1">
+          <p className="font-semibold text-white">
+            DEEPAK BHANDARI (Proprietor, Compliance & Grievance Officer) — KARDB Equity Research
+          </p>
+          <p>
+            SEBI Registration No.: INH000033293 (Type: Individual | Validity:
+            Perpetual) | BSE Enlistment No.: 7839
+          </p>
+          <p>
+            Registered Office: 105, Third Floor, A Block, Lok Vihar,
+            Pitampura, Delhi – 110034
+          </p>
+          <p>
+            Phone:{" "}
+            <a
+              href="tel:+917290983117"
+              className="transition hover:text-cyan-400"
+            >
+              +91 7290983117
+            </a>
+            {" | "}Client Inquiries:{" "}
+            <a
+              href="mailto:kardb.research@gmail.com"
+              className="transition hover:text-cyan-400"
+            >
+              kardb.research@gmail.com
+            </a>
+            {" | "}Compliance &amp; Grievance:{" "}
+            <a
+              href="mailto:emailtodeep@gmail.com"
+              className="transition hover:text-cyan-400"
+            >
+              emailtodeep@gmail.com
+            </a>
+          </p>
+        </div>
+
+        <div className="mx-auto mt-5 max-w-5xl space-y-2 text-sm">
+          <p>
+            Registration granted by SEBI, enlistment as RA with Exchange (BSE)
+            and certification from NISM in no way guarantee performance of the
+            intermediary or provide any assurance of returns to investors.
+          </p>
+          <p>
+            Investments in the securities market are subject to market risks.
+            Read all related documents carefully before investing.
+          </p>
+        </div>
+
+        <nav
+          aria-label="Investor grievance portals"
+          className="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2"
+        >
           <a
-            href="tel:+917290983117"
-            className="transition hover:text-cyan-400"
+            href="https://scores.sebi.gov.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-cyan-400 underline underline-offset-4 transition hover:text-cyan-300"
           >
-            +91 7290983117
+            SEBI SCORES 2.0 ↗
           </a>
-        </p>
-        <p className="mt-2">
-          Registration granted by SEBI and certification from NISM in no way
-          guarantee performance of the intermediary or provide any assurance
-          of returns to investors.
-        </p>
-        <p className="mt-2">
-          Investments in the securities market are subject to market risks.
-          Read all related documents carefully before investing.
-        </p>
-        <p className="mt-3">
+          <a
+            href="https://smartodr.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-cyan-400 underline underline-offset-4 transition hover:text-cyan-300"
+          >
+            SMART ODR ↗
+          </a>
+        </nav>
+
+        <p className="mt-5">
           © {new Date().getFullYear()} KARDB. All rights reserved.
         </p>
       </div>

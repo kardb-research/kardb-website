@@ -194,9 +194,7 @@ export default function PricingPage() {
               </h3>
 
               <p className="mt-3 text-sm leading-7 text-slate-300">
-                Access a structured collection of research and market
-                intelligence resources designed to support informed
-                informed equity research decisions.
+                Access a structured collection of research and market intelligence resources designed to support informed equity research decisions.
               </p>
             </div>
 
@@ -402,24 +400,6 @@ export default function PricingPage() {
               </article>
             ))}
           </div>
-
-          {/* MULTIPLE REPORT BENEFIT */}
-          <section className="mt-8 rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 md:p-8">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <h3 className="text-xl font-bold text-white">
-                Multiple Report Benefit
-              </h3>
-
-              <p className="text-3xl font-black text-emerald-300">
-                15% OFF
-              </p>
-            </div>
-
-            <p className="mt-2 text-sm leading-6 text-slate-300">
-              15% discount on each subsequent eligible individual report
-              after the first. Not applicable to subscriptions.
-            </p>
-          </section>
 
           {/* RESEARCH FRAMEWORK */}
           <details className="mt-8 rounded-2xl border border-slate-700 bg-slate-900/50 p-6">

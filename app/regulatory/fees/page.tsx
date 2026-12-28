@@ -32,7 +32,7 @@ export default function Page() {
     <ContentPage
       eyebrow="FEE DISCLOSURE"
       title="Research Fee Structure"
-      intro="This page sets out the published fees for KARDB Equity Research services and explains the SEBI fee-related requirements applicable to Research Analysts. Services are provided subject to client eligibility, KYC, the applicable client agreement, MITC, disclosures and consent."
+      intro="This page explains the fee-related requirements applicable to KARDB Equity Research services under the SEBI Research Analyst framework. Applicable service fees are communicated separately during client enquiry and onboarding. Services are subject to client eligibility, KYC, the applicable client agreement, MITC, disclosures and consent."
     >
       <InfoBlock title="KARDB Equity Research — registration details">
         <div className="rounded-xl border border-slate-700 p-5">
@@ -58,87 +58,80 @@ export default function Page() {
         </div>
       </InfoBlock>
 
-      <InfoBlock title="1. KARDB subscription plans">
+      <InfoBlock title="1. KARDB research services and fee communication">
         <p>
-          KARDB offers the following research subscription plans. Market
-          Brief and Economic Intelligence are included in each subscription
-          plan.
+          KARDB offers research subscriptions for different access periods
+          and individual company research reports based on the selected
+          research scope. Subscription access and individual research reports
+          are separate offerings. An individual report does not require a
+          platform subscription.
         </p>
-
-        <div className="mt-4 overflow-x-auto">
-          <table className="w-full border-collapse text-left">
-            <thead>
-              <tr className="border-b border-slate-700">
-                <th className="px-3 py-3 font-semibold">Plan</th>
-                <th className="px-3 py-3 font-semibold">Subscription fee</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr className="border-b border-slate-800">
-                <td className="px-3 py-3">Quarterly</td>
-                <td className="px-3 py-3 font-semibold">₹19,999</td>
-              </tr>
-              <tr className="border-b border-slate-800">
-                <td className="px-3 py-3">Half-yearly</td>
-                <td className="px-3 py-3 font-semibold">₹29,999</td>
-              </tr>
-              <tr className="border-b border-slate-800">
-                <td className="px-3 py-3">Annual</td>
-                <td className="px-3 py-3 font-semibold">₹49,999</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
+        <p className="mt-3">
+          The available subscription periods are Quarterly, Half-Yearly and
+          Yearly. Individual company research reports are offered at Basic,
+          Detailed and In-Depth research levels. The applicable service scope,
+          fee and terms are communicated directly to the client before
+          onboarding and payment.
+        </p>
+        <p className="mt-3">
+          Please refer to the Pricing page for the current service categories
+          and research coverage. For applicable fee details, contact KARDB
+          through the enquiry channels below.
+        </p>
         <p className="mt-4">
-          Subscription access and the applicable service period begin only
-          after completion of the required onboarding formalities and
-          confirmation of the agreed fee.
+          <a href="/pricing" className={linkClass}>
+            View KARDB Pricing and Research Services
+          </a>
         </p>
       </InfoBlock>
 
-      <InfoBlock title="2. Individual research charges">
-        <p>
-          Individual company research reports are available separately from
-          the subscription plans, subject to the scope agreed with the client.
-        </p>
-
-        <div className="mt-4 overflow-x-auto">
-          <table className="w-full border-collapse text-left">
-            <thead>
-              <tr className="border-b border-slate-700">
-                <th className="px-3 py-3 font-semibold">Research service</th>
-                <th className="px-3 py-3 font-semibold">Fee</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr className="border-b border-slate-800">
-                <td className="px-3 py-3">Basic Research</td>
-                <td className="px-3 py-3 font-semibold">₹999</td>
-              </tr>
-              <tr className="border-b border-slate-800">
-                <td className="px-3 py-3">Detailed Research</td>
-                <td className="px-3 py-3 font-semibold">₹1,999</td>
-              </tr>
-              <tr className="border-b border-slate-800">
-                <td className="px-3 py-3">In-Depth Research</td>
-                <td className="px-3 py-3 font-semibold">₹2,499</td>
-              </tr>
-            </tbody>
-          </table>
+      <InfoBlock title="2. Fee enquiry and contact">
+        <div className="grid items-center gap-6 rounded-xl border border-slate-700 p-5 md:grid-cols-2">
+          <div>
+            <p>
+              	Subscription plans and applicable fee details will be shared individually upon enquiry through WhatsApp or email. Contact our team to understand the 		available research services and onboarding process.
+            </p>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <a
+                href="https://wa.me/917290983117?text=Hello%20KARDB%20Equity%20Research%20Team%2C%20I%20would%20like%20to%20know%20more%20about%20your%20research%20services%2C%20subscription%20plans%20and%20applicable%20fee%20details.%20Please%20share%20the%20information%20with%20me.%20Thank%20you."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center rounded-lg bg-cyan-300 px-5 py-3 text-sm font-bold text-slate-950"
+              >
+                Enquire via WhatsApp
+              </a>
+              <a
+  href="mailto:kardb.research@gmail.com?subject=KARDB%20Research%20Enquiry"
+  className="inline-flex flex-col items-center justify-center rounded-lg border border-cyan-400 px-5 py-2 text-cyan-300"
+>
+  <span className="text-sm font-bold">Email KARDB</span>
+  <span className="text-[10px] font-medium">
+    kardb.research@gmail.com
+  </span>
+</a>
+            </div>
+            <p className="mt-4 text-sm">
+              Phone: <a href="tel:+917290983117" className={linkClass}>+91 7290983117</a>
+            </p>
+          </div>
+          <div className="flex flex-col items-center text-center">
+            <div className="rounded-2xl bg-white p-4 shadow-xl">
+              <img
+                src="/kardb-whatsapp-qr.png"
+                alt="Scan to connect with KARDB Equity Research on WhatsApp"
+                width="256"
+                height="256"
+                className="h-56 w-56 object-contain md:h-64 md:w-64"
+              />
+            </div>
+            <p className="mt-4 text-sm font-bold text-white">
+              Scan to connect on WhatsApp
+            </p>
+            <p className="mt-1 text-xs text-slate-400">
+              Scan the QR code and send your enquiry.
+            </p>
+          </div>
         </div>
-
-        <p className="mt-4">
-          A 15% discount is offered on subsequent individual research
-          reports, subject to the applicable service terms and confirmation
-          at the time of engagement.
-        </p>
-        <p className="mt-3">
-          Individual report charges are separate from subscription charges.
-          All fees paid by an eligible individual/HUF client for KARDB
-          research services are considered together when applying the
-          applicable annual family-level fee ceiling.
-        </p>
       </InfoBlock>
 
       <InfoBlock title="3. SEBI fee ceiling and applicability">
@@ -278,15 +271,10 @@ export default function Page() {
 
       <InfoBlock title="8. Statutory charges and taxes">
         <p>
-          The SEBI-prescribed annual fee ceiling excludes statutory charges.
-          Any tax or statutory charge that is legally applicable to a
-          particular service or transaction will be disclosed in the
-          applicable fee communication and invoice.
+	The SEBI-prescribed annual fee ceiling excludes statutory charges. KARDB Equity Research is currently not registered under GST as its turnover is within the 	statutory exemption threshold; accordingly, no GST is charged on research service fees at present. If GST or any other statutory tax or charge becomes legally 	applicable in the future, it will be disclosed in advance in the applicable fee communication and invoice.
         </p>
         <p className="mt-3">
-          The published fees on this page should be read together with the
-          applicable client agreement, service terms and invoice. Tax
-          treatment is determined in accordance with applicable law.
+	The fee communicated to the client should be read together with the applicable client agreement, service terms and invoice. Tax treatment is determined in 	accordance with applicable law.
         </p>
       </InfoBlock>
 
@@ -333,8 +321,8 @@ export default function Page() {
           </a>
         </p>
         <p className="mt-4 text-sm text-slate-400">
-          This page is an informational fee disclosure and should be read
-          with the applicable client agreement, MITC and service terms. It
+          This page is an informational regulatory fee disclosure and should
+          be read with the applicable client agreement, MITC and service terms. It
           does not constitute a guarantee of returns or an endorsement by
           SEBI or BSE. If there is any inconsistency, applicable laws,
           regulations, circulars and directions prevail.
