@@ -54,14 +54,12 @@ const researchPlans = [
     points: 6,
     description:
       "Essential company research covering business fundamentals, industry positioning, financial performance and risk assessment.",
-    scope: "Research Points 1â€“6",
   },
   {
     name: "Detailed Research",
     points: 10,
     description:
       "Expanded company research covering financial performance, cash flows, cost structure, working capital, management and associated risks.",
-    scope: "Research Points 1â€“10",
     featured: true,
   },
   {
