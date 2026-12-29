@@ -24,6 +24,20 @@ export default async function SiteHeader() {
   let isTrialActive = false;
   let userName = "";
 
+if (user) {
+  const metadata = user.user_metadata || {};
+
+  const metadataName =
+  metadata.full_name?.trim() ||
+  metadata.name?.trim() ||
+  [metadata.given_name, metadata.family_name]
+    .filter(Boolean)
+    .join(" ")
+    .trim();
+
+  userName = metadataName || user.email?.split("@")[0] || "";
+}	
+
   if (user) {
     const { data, error } = await supabase.rpc("get_header_access");
 
@@ -33,7 +47,7 @@ export default async function SiteHeader() {
       isAdmin = access.role === "admin";
       hasActiveSubscription =
         access.has_active_subscription === true;
-      userName = access.full_name || "";
+      userName = access.full_name?.trim() || userName;
     }
 
     const { data: trialData, error: trialError } =
