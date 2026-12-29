@@ -1,6 +1,8 @@
+
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import RegulatoryNoticeModal from "@/components/RegulatoryNoticeModal";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -64,6 +66,7 @@ export default function RootLayout({
     >
       <body className="flex min-h-full flex-col antialiased">
         {children}
+        <RegulatoryNoticeModal />
       </body>
     </html>
   );

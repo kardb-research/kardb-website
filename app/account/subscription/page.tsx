@@ -91,7 +91,7 @@ export default async function SubscriptionPage() {
           )}
 
           <Link
-            href="/pricing"
+            href="/account/subscription/plans"
             className="mt-7 inline-block rounded-lg bg-cyan-400 px-5 py-3 text-sm font-bold text-slate-950"
           >
             View Plans

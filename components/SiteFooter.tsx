@@ -49,12 +49,7 @@ export default function SiteFooter() {
             <Link className="block hover:text-cyan-400" href="/account/register">
               Register
             </Link>
-            <a
-              className="block hover:text-cyan-400"
-              href="tel:+917290983117"
-            >
-              Contact: +91 7290983117
-            </a>
+           
           </div>
         </nav>
 
