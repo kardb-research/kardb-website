@@ -15,6 +15,10 @@ export default function RegulatoryNoticeModal() {
 
       if (!alreadySeen) {
         setIsOpen(true);
+      } else {
+        window.dispatchEvent(
+          new Event("kardb:mitc-closed")
+        );
       }
     } catch {
       setIsOpen(true);
@@ -25,10 +29,14 @@ export default function RegulatoryNoticeModal() {
     try {
       sessionStorage.setItem(SESSION_KEY, "true");
     } catch {
-      // Continue closing the notice if session storage is unavailable.
+      // Continue even if session storage is unavailable.
     }
 
     setIsOpen(false);
+
+    window.dispatchEvent(
+      new Event("kardb:mitc-closed")
+    );
   };
 
   if (!isOpen) return null;
