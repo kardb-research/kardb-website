@@ -134,7 +134,7 @@ export default function PricingPage() {
               >
                 {plan.featured && (
                   <p className="text-xs font-bold tracking-widest text-cyan-300">
-                    POPULAR
+                    
                   </p>
                 )}
 
@@ -363,11 +363,6 @@ export default function PricingPage() {
                     : "border-slate-700 bg-slate-900/60"
                 }`}
               >
-                {plan.featured && (
-                  <p className="text-xs font-bold tracking-widest text-cyan-300">
-                    POPULAR
-                  </p>
-                )}
 
                 <h3 className="mt-3 text-xl font-bold text-white">
                   {plan.name}
